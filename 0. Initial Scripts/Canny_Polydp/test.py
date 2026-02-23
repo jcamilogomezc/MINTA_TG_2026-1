@@ -2,6 +2,7 @@
 from canny_polydp import detectar_esquinas_hoja
 from perspective_transform import transformar_perspectiva
 import cv2
+import os
 
 
 def mostrar_imagen_ajustada(titulo, imagen, max_ancho=1200, max_alto=800):
@@ -64,7 +65,9 @@ USAR_VENTANAS_REDIMENSIONABLES = False
 # PROCESAMIENTO
 # ==============================================================================
 
-img = 'Canny_Polydp/foto_hoja_txt.jpeg'
+# Construye la ruta relativa a la ubicación del propio script
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+img = os.path.join(BASE_DIR, 'foto_hoja_txt.jpeg')
 
 esquinas = detectar_esquinas_hoja(img)
 print("Esquinas detectadas:")

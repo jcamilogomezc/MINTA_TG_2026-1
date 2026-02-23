@@ -17,10 +17,11 @@ def detectar_esquinas_hoja(imagen_path, mostrar_pasos=False):
     
     # Cargar imagen
     if isinstance(imagen_path, str):
-        imagen = cv2.imread(imagen_path)
+        img_array = np.fromfile(imagen_path, dtype=np.uint8)
+        imagen = cv2.imdecode(img_array, cv2.IMREAD_COLOR)
     else:
         imagen = imagen_path.copy()
-    
+
     if imagen is None:
         raise ValueError("No se pudo cargar la imagen")
     
