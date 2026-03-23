@@ -60,3 +60,74 @@ Uploaded image files are stored under `volumes/uploads` on the host.
 - `GET /docs`  
   Auto-generated Swagger UI provided by FastAPI.
 
+## Mobile HTTPS via ngrok
+
+Use ngrok to expose your local HTTP service (frontend or backend) over a public HTTPS URL. Your app still runs plain HTTP in Docker; ngrok handles TLS termination.
+
+### Prerequisites
+
+- ngrok account and CLI installed: [https://ngrok.com/download](https://ngrok.com/download)
+- ngrok auth token from the ngrok dashboard
+
+### Configure token
+
+1. In `camera-upload-project`, copy `.env.example` to `.env`.
+2. Edit `.env` and set:
+
+```bash
+NGROK_AUTHTOKEN=your_real_token
+NGROK_PORT=3000
+```
+
+`NGROK_PORT=3000` exposes the frontend. Set `8000` if you want the backend API tunnel instead.
+
+### Start local stack + HTTPS tunnel
+
+1. Start your app locally (HTTP only):
+
+```bash
+docker compose up --build
+```
+
+2. In another terminal, start ngrok tunnel:
+
+```bash
+./dev-tunnel.sh
+```
+
+On Windows PowerShell:
+
+```powershell
+.\dev-tunnel.ps1
+```
+
+Optional custom port:
+
+```bash
+./dev-tunnel.sh 3000
+```
+
+Windows PowerShell with custom port:
+
+```powershell
+.\dev-tunnel.ps1 -Port 3000
+```
+
+You can still run ngrok directly if preferred:
+
+```bash
+ngrok http 3000
+```
+
+### Open from phone (any network)
+
+1. Copy the HTTPS URL printed by `dev-tunnel.sh` (for example `https://abc123.ngrok-free.app`).
+2. Open it on your phone browser.
+3. Use the app normally; requests to `/api` are proxied by the frontend container to the backend container.
+
+### Notes
+
+- No frontend/backend TLS config is needed; services remain on local HTTP.
+- `API_ENDPOINT` uses relative path (`/api/upload`), so no hard-coded hostname/protocol breaks through ngrok.
+- Backend CORS is enabled (`allow_origins=["*"]`), so requests from ngrok domain are accepted.
+

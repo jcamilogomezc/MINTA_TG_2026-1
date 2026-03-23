@@ -33,12 +33,53 @@ function CameraUpload() {
         );
         return;
       }
-      const stream = await navigator.mediaDevices.getUserMedia({
-        video: {
-          facingMode: { ideal: "user" },
-        },
-        audio: false,
-      });
+      let stream;
+      try {
+        // Strongly prefer the back camera on phones.
+        stream = await navigator.mediaDevices.getUserMedia({
+          video: {
+            facingMode: { exact: "environment" },
+          },
+          audio: false,
+        });
+      } catch (_exactBackCameraError) {
+        // Some browsers do not support exact facingMode. Try an ideal hint.
+        try {
+          stream = await navigator.mediaDevices.getUserMedia({
+            video: {
+              facingMode: { ideal: "environment" },
+            },
+            audio: false,
+          });
+        } catch (_idealBackCameraError) {
+          // Try selecting back camera by device label when available.
+          try {
+            const devices = await navigator.mediaDevices.enumerateDevices();
+            const backCamera = devices.find(
+              (device) =>
+                device.kind === "videoinput" &&
+                /back|rear|environment|trasera|posterior/i.test(device.label)
+            );
+
+            if (backCamera?.deviceId) {
+              stream = await navigator.mediaDevices.getUserMedia({
+                video: {
+                  deviceId: { exact: backCamera.deviceId },
+                },
+                audio: false,
+              });
+            } else {
+              throw new Error("Back camera not identified by label");
+            }
+          } catch (_byLabelError) {
+            // Final fallback for desktop webcams.
+            stream = await navigator.mediaDevices.getUserMedia({
+              video: true,
+              audio: false,
+            });
+          }
+        }
+      }
       if (videoRef.current) {
         videoRef.current.srcObject = stream;
         await videoRef.current.play();
