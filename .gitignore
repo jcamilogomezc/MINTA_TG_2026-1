@@ -1,6 +1,10 @@
 # Specific folders
 sam2/
 checkpoints/
+imgs_heic/
+imgs_jpeg/
+imgs/
+
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
