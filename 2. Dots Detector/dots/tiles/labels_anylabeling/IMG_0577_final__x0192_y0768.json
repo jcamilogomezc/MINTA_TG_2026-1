@@ -1,0 +1,179 @@
+{
+  "version": "0.4.35",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          128.28169014084506,
+          30.394366197183103
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          79.83098591549296,
+          86.45070422535213
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          126.87323943661971,
+          87.01408450704226
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          45.46478873239437,
+          110.95774647887325
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          46.02816901408451,
+          138.84507042253523
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          124.90140845070422,
+          141.38028169014086
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          159.83098591549296,
+          142.22535211267606
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          125.46478873239437,
+          197.71830985915494
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          44.33802816901409,
+          197.1549295774648
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          44.33802816901409,
+          221.94366197183098
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          43.21126760563381,
+          249.83098591549296
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          203.77464788732394,
+          225.88732394366198
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          241.5211267605634,
+          201.94366197183098
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    }
+  ],
+  "imagePath": "IMG_0577_final__x0192_y0768.png",
+  "imageData": null,
+  "imageHeight": 256,
+  "imageWidth": 256
+}

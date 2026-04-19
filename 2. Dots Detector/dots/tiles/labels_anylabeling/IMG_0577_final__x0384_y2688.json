@@ -1,0 +1,23 @@
+{
+  "version": "0.4.35",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          161.52112676056336,
+          3.6338028169014183
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    }
+  ],
+  "imagePath": "IMG_0577_final__x0384_y2688.png",
+  "imageData": null,
+  "imageHeight": 256,
+  "imageWidth": 256
+}

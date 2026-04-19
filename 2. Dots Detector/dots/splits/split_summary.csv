@@ -1,0 +1,4 @@
+split,num_pages,num_tiles,pages
+train,1,210,IMG_0576_final
+val,1,210,IMG_0577_final
+test,1,255,IMG_0575_final
