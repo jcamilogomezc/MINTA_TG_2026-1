@@ -1,0 +1,88 @@
+{
+  "version": "0.4.35",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          65.05501618122977,
+          187.2233009708738
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          65.05501618122977,
+          218.6148867313916
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          64.40776699029126,
+          246.77022653721681
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          148.55016181229774,
+          186.57605177993528
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          185.1197411003236,
+          185.60517799352752
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "punto_braille",
+      "text": "",
+      "points": [
+        [
+          230.10355987055016,
+          183.663430420712
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    }
+  ],
+  "imagePath": "IMG_0575_final__x1536_y1152.png",
+  "imageData": null,
+  "imageHeight": 256,
+  "imageWidth": 256
+}
