@@ -1,9 +1,9 @@
 # Specific folders
 sam2/
 checkpoints/
-imgs_heic/
-imgs_jpeg/
-imgs/
+2. Dots Detector/database/imgs_heic/
+2. Dots Detector/database/imgs_jpeg/
+2. Dots Detector/database/imgs/
 
 
 # Byte-compiled / optimized / DLL files
