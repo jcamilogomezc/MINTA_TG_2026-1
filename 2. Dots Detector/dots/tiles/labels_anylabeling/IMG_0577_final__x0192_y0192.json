@@ -131,10 +131,63 @@
       "group_id": null,
       "shape_type": "point",
       "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          76.18548387096774,
+          17.798387096774213
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          154.25,
+          21.66935483870968
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          153.92741935483872,
+          46.18548387096775
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          186.83064516129036,
+          44.572580645161295
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
     }
   ],
   "imagePath": "IMG_0577_final__x0192_y0192.png",
   "imageData": null,
   "imageHeight": 256,
-  "imageWidth": 256
+  "imageWidth": 256,
+  "text": ""
 }

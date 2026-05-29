@@ -1,0 +1,140 @@
+{
+  "version": "0.4.35",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          157.70027247956403,
+          10.561307901907355
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          205.9291553133515,
+          41.079019073569484
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          242.16893732970027,
+          40.26158038147139
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          239.44414168937328,
+          11.10626702997275
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          240.80653950953678,
+          72.141689373297
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          157.15531335149862,
+          131.54223433242507
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          157.4277929155313,
+          162.0599455040872
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          123.09536784741145,
+          187.94550408719346
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          73.2316076294278,
+          129.6348773841962
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          39.9891008174387,
+          128.8174386920981
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    }
+  ],
+  "imagePath": "IMG_0575_final__x1920_y0192.png",
+  "imageData": null,
+  "imageHeight": 256,
+  "imageWidth": 256
+}

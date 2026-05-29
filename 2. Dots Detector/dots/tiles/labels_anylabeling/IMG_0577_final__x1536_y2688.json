@@ -1,0 +1,23 @@
+{
+  "version": "0.4.35",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          100.13855421686748,
+          9.77710843373495
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    }
+  ],
+  "imagePath": "IMG_0577_final__x1536_y2688.png",
+  "imageData": null,
+  "imageHeight": 256,
+  "imageWidth": 256
+}

@@ -1,0 +1,62 @@
+{
+  "version": "0.4.35",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          40.67029972752043,
+          43.531335149863764
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          74.45776566757493,
+          43.258855585831064
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          158.1089918256131,
+          42.71389645776567
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          245.8474114441417,
+          43.258855585831064
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    }
+  ],
+  "imagePath": "IMG_0575_final__x1152_y3072.png",
+  "imageData": null,
+  "imageHeight": 256,
+  "imageWidth": 256
+}

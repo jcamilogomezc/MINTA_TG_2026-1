@@ -1,0 +1,218 @@
+{
+  "version": "0.4.35",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          16.90977443609023,
+          51.872180451127825
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          101.87218045112782,
+          52.624060150375946
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          135.70676691729324,
+          53.37593984962407
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          184.9548872180451,
+          53.00000000000001
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          219.91729323308266,
+          82.69924812030075
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          220.29323308270676,
+          112.77443609022558
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          183.8270676691729,
+          112.77443609022558
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          134.9548872180451,
+          113.5263157894737
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          100.74436090225565,
+          113.5263157894737
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          51.1203007518797,
+          81.19548872180451
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          135.70676691729324,
+          177.06015037593986
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          220.6691729323308,
+          178.5639097744361
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          184.57894736842104,
+          206.38345864661653
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          136.08270676691728,
+          204.1278195488722
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          220.29323308270676,
+          237.21052631578945
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          49.99248120300753,
+          236.0827067669173
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    }
+  ],
+  "imagePath": "IMG_0575_final__x1344_y2880.png",
+  "imageData": null,
+  "imageHeight": 256,
+  "imageWidth": 256
+}

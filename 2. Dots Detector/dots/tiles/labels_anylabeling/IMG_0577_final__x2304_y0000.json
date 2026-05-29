@@ -1,0 +1,36 @@
+{
+  "version": "0.4.35",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          212.4879518072289,
+          205.25903614457832
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    },
+    {
+      "label": "hueco_braille",
+      "text": "",
+      "points": [
+        [
+          213.09036144578312,
+          234.17469879518072
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "point",
+      "flags": {}
+    }
+  ],
+  "imagePath": "IMG_0577_final__x2304_y0000.png",
+  "imageData": null,
+  "imageHeight": 256,
+  "imageWidth": 256
+}

@@ -1,210 +1,210 @@
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y0000.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y0192.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y0384.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y0576.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y0768.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y0960.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y1152.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y1344.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y1536.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y1728.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y1920.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y2112.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y2304.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y2496.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y2688.png
-d:\Documentos\Universidad\Maestría IA\Semestres\Semestre 2\Trabajo de Grado\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y0000.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y0192.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y0384.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y0576.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y0768.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y0960.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y1152.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y1344.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y1536.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y1728.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y1920.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y2112.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y2304.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y2496.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0000_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0192_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0384_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0576_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0768_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x0960_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1152_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1344_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1536_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1728_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x1920_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2112_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2304_y2688.png
+d:\Documentos\Universidad\MINTA\Semestres\2\TG\MINTA_TG_2026-1\2. Dots Detector\dots\tiles\images\IMG_0577_final__x2496_y2688.png

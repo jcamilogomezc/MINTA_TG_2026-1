@@ -6,6 +6,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))   # ...\dots\src
 PROJECT_DIR = os.path.dirname(BASE_DIR)                 # ...\dots
 
 META_CSV = os.path.join(PROJECT_DIR, "metadata", "tiles_index.csv")
+IMAGES_DIR = os.path.join(PROJECT_DIR, "tiles", "images")
 OUT_DIR = os.path.join(PROJECT_DIR, "splits")
 
 os.makedirs(OUT_DIR, exist_ok=True)
@@ -14,6 +15,20 @@ if not os.path.exists(META_CSV):
     raise FileNotFoundError(f"No existe el archivo de metadata: {META_CSV}")
 
 df = pd.read_csv(META_CSV)
+
+# Rutas absolutas antiguas (p. ej. tras mover el repo) -> ruta actual del proyecto.
+df["tile_path"] = df["tile_name"].apply(lambda name: os.path.join(IMAGES_DIR, name))
+
+before = len(df)
+df = df[df["tile_path"].apply(os.path.isfile)].copy()
+dropped = before - len(df)
+if dropped > 0:
+    print(f"[WARN] Se omitieron {dropped} tiles sin imagen en {IMAGES_DIR}")
+
+if len(df) == 0:
+    raise FileNotFoundError(f"No hay tiles con imagen en: {IMAGES_DIR}")
+
+df.to_csv(META_CSV, index=False)
 
 required_cols = {"tile_name", "tile_path", "page_id"}
 missing_cols = required_cols - set(df.columns)

@@ -2,23 +2,35 @@ import os
 import json
 import cv2
 import numpy as np
+from glob import glob
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))   # ...\dots\src
-PROJECT_DIR = os.path.dirname(BASE_DIR)                 # ...\dots
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+PROJECT_DIR = os.path.dirname(BASE_DIR)
 
-JSON_DIR = os.path.join(PROJECT_DIR, "tiles", "labels_anylabeling")
-IMG_DIR = os.path.join(PROJECT_DIR, "tiles", "images")
-OUT_MASK_DIR = os.path.join(PROJECT_DIR, "tiles", "masks")
-OUT_OV_DIR = os.path.join(PROJECT_DIR, "tiles", "overlays")
-
-os.makedirs(OUT_MASK_DIR, exist_ok=True)
-os.makedirs(OUT_OV_DIR, exist_ok=True)
-
-TARGET_LABEL = "punto_braille"
-POINT_RADIUS = 8
-MASK_VALUE = 255
+TILES_DIR = os.path.join(PROJECT_DIR, "tiles", "images")
+LABELS_DIR = os.path.join(PROJECT_DIR, "tiles", "labels_anylabeling")
+MASKS_DIR = os.path.join(PROJECT_DIR, "tiles", "masks")
+MASKS_PREVIEW_DIR = os.path.join(PROJECT_DIR, "tiles", "masks_preview")
 
 VALID_IMAGE_EXTS = [".png", ".jpg", ".jpeg", ".bmp", ".tif", ".tiff"]
+
+CLASS_MAP = {
+    "punto_braille": 1,
+    "hueco_braille": 2,
+}
+
+# Valores 0/127/255 solo para revisión visual (no usar en entrenamiento).
+PREVIEW_CLASS_VALUES = {
+    0: 0,
+    1: 127,
+    2: 255,
+}
+
+POINT_RADIUS = 4
+
+def ensure_dir(path):
+    os.makedirs(path, exist_ok=True)
+    return path
 
 def imread_unicode(path, flags=cv2.IMREAD_COLOR):
     if not os.path.exists(path):
@@ -38,157 +50,158 @@ def imwrite_unicode(path, image):
         buffer.tofile(path)
     return ok
 
-def make_overlay(image, mask):
-    if len(image.shape) == 2:
-        image = cv2.cvtColor(image, cv2.COLOR_GRAY2BGR)
+def list_image_files(folder):
+    files = []
+    if not os.path.exists(folder):
+        return files
+    for name in sorted(os.listdir(folder)):
+        ext = os.path.splitext(name)[1].lower()
+        if ext in VALID_IMAGE_EXTS:
+            files.append(os.path.join(folder, name))
+    return files
 
-    overlay = image.copy()
-    overlay[mask > 0] = (0, 0, 255)
-    blended = cv2.addWeighted(image, 0.75, overlay, 0.25, 0)
-    return blended
+def build_json_index(labels_dir):
+    json_paths = glob(os.path.join(labels_dir, "**", "*.json"), recursive=True)
+    index = {}
+    duplicates = {}
 
-def resolve_image_path(stem, image_path_from_json=None):
-    if image_path_from_json:
-        candidate = os.path.join(IMG_DIR, os.path.basename(image_path_from_json))
-        if os.path.exists(candidate):
-            return candidate
-
-    for ext in VALID_IMAGE_EXTS:
-        candidate = os.path.join(IMG_DIR, stem + ext)
-        if os.path.exists(candidate):
-            return candidate
-
-    return None
-
-def draw_point(mask, x, y, radius=POINT_RADIUS, value=MASK_VALUE):
-    x_i = int(round(x))
-    y_i = int(round(y))
-    cv2.circle(mask, (x_i, y_i), radius, value, -1)
-
-def draw_shape(mask, shape):
-    label = shape.get("label", "")
-    if label != TARGET_LABEL:
-        return 0
-
-    shape_type = str(shape.get("shape_type", "")).lower()
-    pts = shape.get("points", [])
-
-    if not pts:
-        return 0
-
-    if shape_type == "point":
-        if len(pts[0]) >= 2:
-            x, y = pts[0]
-            draw_point(mask, x, y)
-            return 1
-        return 0
-
-    elif shape_type == "circle":
-        if len(pts) >= 2:
-            x1, y1 = pts[0]
-            x2, y2 = pts[1]
-            r = int(round(((x2 - x1) ** 2 + (y2 - y1) ** 2) ** 0.5))
-            r = max(r, 1)
-            cv2.circle(mask, (int(round(x1)), int(round(y1))), r, MASK_VALUE, -1)
-            return 1
-        return 0
-
-    elif shape_type == "rectangle":
-        if len(pts) >= 2:
-            x1, y1 = pts[0]
-            x2, y2 = pts[1]
-            x1, x2 = sorted([int(round(x1)), int(round(x2))])
-            y1, y2 = sorted([int(round(y1)), int(round(y2))])
-            cv2.rectangle(mask, (x1, y1), (x2, y2), MASK_VALUE, -1)
-            return 1
-        return 0
-
-    elif shape_type == "polygon":
-        poly = np.array([[int(round(x)), int(round(y))] for x, y in pts], dtype=np.int32)
-        if len(poly) >= 3:
-            cv2.fillPoly(mask, [poly], MASK_VALUE)
-            return 1
-        return 0
-
-    return 0
-
-print("BASE_DIR:", BASE_DIR)
-print("PROJECT_DIR:", PROJECT_DIR)
-print("JSON_DIR:", JSON_DIR)
-print("IMG_DIR:", IMG_DIR)
-print("OUT_MASK_DIR:", OUT_MASK_DIR)
-print("OUT_OV_DIR:", OUT_OV_DIR)
-print("TARGET_LABEL:", TARGET_LABEL)
-print("POINT_RADIUS:", POINT_RADIUS)
-
-if not os.path.exists(JSON_DIR):
-    raise FileNotFoundError(f"No existe la carpeta de labels: {JSON_DIR}")
-
-if not os.path.exists(IMG_DIR):
-    raise FileNotFoundError(f"No existe la carpeta de imágenes: {IMG_DIR}")
-
-json_files = sorted([f for f in os.listdir(JSON_DIR) if f.lower().endswith(".json")])
-
-if len(json_files) == 0:
-    print("No se encontraron archivos JSON en labels_anylabeling.")
-
-total_json = 0
-total_shapes = 0
-total_valid = 0
-
-for filename in json_files:
-    json_path = os.path.join(JSON_DIR, filename)
-
-    try:
-        with open(json_path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-    except Exception as e:
-        print(f"Error leyendo JSON {json_path}: {e}")
-        continue
-
-    image_h = data.get("imageHeight", None)
-    image_w = data.get("imageWidth", None)
-    image_path_json = data.get("imagePath", None)
-    shapes = data.get("shapes", [])
-
-    if image_h is None or image_w is None:
-        print(f"JSON sin imageHeight/imageWidth: {json_path}")
-        continue
-
-    mask = np.zeros((int(image_h), int(image_w)), dtype=np.uint8)
-
-    valid_count = 0
-    for shape in shapes:
-        total_shapes += 1
-        valid_count += draw_shape(mask, shape)
-
-    stem = os.path.splitext(filename)[0]
-
-    mask_path = os.path.join(OUT_MASK_DIR, f"{stem}.png")
-    ok_mask = imwrite_unicode(mask_path, mask)
-    if not ok_mask:
-        print(f"No se pudo guardar máscara: {mask_path}")
-        continue
-
-    img_path = resolve_image_path(stem, image_path_json)
-    if img_path is not None:
-        img = imread_unicode(img_path, cv2.IMREAD_COLOR)
-        if img is not None:
-            overlay = make_overlay(img, mask)
-            ov_path = os.path.join(OUT_OV_DIR, f"{stem}.png")
-            ok_ov = imwrite_unicode(ov_path, overlay)
-            if not ok_ov:
-                print(f"No se pudo guardar overlay: {ov_path}")
+    for path in json_paths:
+        stem = os.path.splitext(os.path.basename(path))[0]
+        if stem in index:
+            duplicates.setdefault(stem, [index[stem]])
+            duplicates[stem].append(path)
         else:
-            print(f"No se pudo leer imagen para overlay: {img_path}")
-    else:
-        print(f"No se encontró imagen asociada para: {stem}")
+            index[stem] = path
 
-    total_json += 1
-    total_valid += valid_count
-    print(f"[OK] {filename} | anotaciones: {len(shapes)} | válidas rasterizadas: {valid_count}")
+    return index, duplicates, json_paths
 
-print("\nProceso terminado.")
-print(f"JSON procesados: {total_json}")
-print(f"Shapes encontradas: {total_shapes}")
-print(f"Shapes rasterizadas: {total_valid}")
+def draw_point_shape(mask, shape):
+    label = shape.get("label", "").strip()
+    shape_type = shape.get("shape_type", "")
+    points = shape.get("points", [])
+
+    if label not in CLASS_MAP:
+        return
+
+    if shape_type != "point":
+        return
+
+    if len(points) < 1:
+        return
+
+    class_id = CLASS_MAP[label]
+    x, y = points[0]
+
+    cx = int(round(x))
+    cy = int(round(y))
+
+    cv2.circle(mask, (cx, cy), POINT_RADIUS, color=class_id, thickness=-1)
+    return True
+
+def mask_to_preview(mask):
+    preview = np.zeros_like(mask)
+    for class_id, value in PREVIEW_CLASS_VALUES.items():
+        preview[mask == class_id] = value
+    return preview
+
+def main():
+    ensure_dir(MASKS_DIR)
+    ensure_dir(MASKS_PREVIEW_DIR)
+
+    print("BASE_DIR   :", BASE_DIR)
+    print("PROJECT_DIR:", PROJECT_DIR)
+    print("TILES_DIR  :", TILES_DIR)
+    print("LABELS_DIR :", LABELS_DIR)
+    print("MASKS_DIR  :", MASKS_DIR)
+    print("MASKS_PREVIEW_DIR:", MASKS_PREVIEW_DIR)
+
+    image_paths = list_image_files(TILES_DIR)
+    if len(image_paths) == 0:
+        print(f"No hay imágenes en: {TILES_DIR}")
+        return
+
+    json_index, duplicates, all_jsons = build_json_index(LABELS_DIR)
+
+    print(f"Imágenes encontradas: {len(image_paths)}")
+    print(f"JSON encontrados: {len(all_jsons)}")
+    print(f"JSON indexados por stem: {len(json_index)}")
+
+    if duplicates:
+        print(f"[WARN] Hay {len(duplicates)} nombres de JSON duplicados. Se usará el primero encontrado.")
+
+    total = 0
+    with_json = 0
+    without_json = 0
+    with_dots = 0
+    shapes_drawn = 0
+    shapes_skipped = 0
+    empty_json_examples = []
+    missing_examples = []
+
+    for img_path in image_paths:
+        img = imread_unicode(img_path, cv2.IMREAD_GRAYSCALE)
+        if img is None:
+            print(f"[WARN] No se pudo leer imagen: {img_path}")
+            continue
+
+        h, w = img.shape[:2]
+        mask = np.zeros((h, w), dtype=np.uint8)
+
+        stem = os.path.splitext(os.path.basename(img_path))[0]
+        json_path = json_index.get(stem, None)
+
+        if json_path is not None and os.path.exists(json_path):
+            with open(json_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+
+            shapes = data.get("shapes", [])
+            for shape in shapes:
+                if draw_point_shape(mask, shape):
+                    shapes_drawn += 1
+                else:
+                    shapes_skipped += 1
+
+            if np.count_nonzero(mask) > 0:
+                with_dots += 1
+            elif shapes and len(empty_json_examples) < 10:
+                empty_json_examples.append(stem)
+
+            with_json += 1
+        else:
+            without_json += 1
+            if len(missing_examples) < 20:
+                missing_examples.append(stem)
+
+        out_path = os.path.join(MASKS_DIR, stem + ".png")
+        imwrite_unicode(out_path, mask)
+
+        preview_path = os.path.join(MASKS_PREVIEW_DIR, stem + ".png")
+        imwrite_unicode(preview_path, mask_to_preview(mask))
+
+        total += 1
+
+    print("\nMáscaras multiclase generadas.")
+    print(f"Total imágenes: {total}")
+    print(f"Con JSON: {with_json}")
+    print(f"Con puntos dibujados: {with_dots}")
+    print(f"Sin JSON (máscara vacía): {without_json}")
+    print(f"Formas dibujadas / omitidas: {shapes_drawn} / {shapes_skipped}")
+    print(f"Radio usado para cada punto: {POINT_RADIUS}")
+    print(
+        "\nNota: tiles/masks/ guarda IDs de clase (0=fondo, 1=punto, 2=hueco). "
+        "En un visor parecen negras porque 1 y 2 son casi negro en escala 0-255. "
+        "Para revisar anotaciones abre tiles/masks_preview/."
+    )
+
+    if empty_json_examples:
+        print("\n[WARN] JSON con formas pero máscara vacía (revisar etiquetas/tipo):")
+        for name in empty_json_examples:
+            print(" -", name)
+
+    if missing_examples:
+        print("\nEjemplos de imágenes sin JSON asociado:")
+        for name in missing_examples:
+            print(" -", name)
+
+if __name__ == "__main__":
+    main()

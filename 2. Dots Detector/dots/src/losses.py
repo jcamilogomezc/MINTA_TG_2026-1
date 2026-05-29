@@ -1,21 +1,13 @@
 import torch
 import torch.nn as nn
 
-class BCEDiceLoss(nn.Module):
-    def __init__(self, smooth=1.0):
+class MultiClassCELoss(nn.Module):
+    def __init__(self, class_weights=None):
         super().__init__()
-        self.bce = nn.BCEWithLogitsLoss()
-        self.smooth = smooth
+        if class_weights is not None:
+            class_weights = torch.tensor(class_weights, dtype=torch.float32)
+        self.class_weights = class_weights
+        self.criterion = nn.CrossEntropyLoss(weight=self.class_weights)
 
-    def forward(self, logits, targets):
-        bce = self.bce(logits, targets)
-        probs = torch.sigmoid(logits)
-
-        probs = probs.view(probs.size(0), -1)
-        targets = targets.view(targets.size(0), -1)
-
-        intersection = (probs * targets).sum(dim=1)
-        dice = (2.0 * intersection + self.smooth) / (probs.sum(dim=1) + targets.sum(dim=1) + self.smooth)
-        dice_loss = 1.0 - dice.mean()
-
-        return bce + dice_loss
+    def forward(self, logits, target):
+        return self.criterion(logits, target)

@@ -1,9 +1,0 @@
-{
-  "use_rgb": false,
-  "batch_size": 32,
-  "epochs": 100,
-  "lr": 0.001,
-  "num_workers": 0,
-  "device": "cuda",
-  "use_amp": true
-}
