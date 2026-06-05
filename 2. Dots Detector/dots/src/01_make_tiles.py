@@ -3,37 +3,15 @@ import cv2
 import numpy as np
 import pandas as pd
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))   # ...\dots\src
-PROJECT_DIR = os.path.dirname(BASE_DIR)                 # ...\dots
+from multiscale import ZOOM_LEVELS, extract_tile_from_image, compute_tile_positions
+from utils import imread_unicode, imwrite_unicode
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+PROJECT_DIR = os.path.dirname(BASE_DIR)
 
 INPUT_DIR = os.path.join(PROJECT_DIR, "imgs_rectified")
-OUT_DIR = os.path.join(PROJECT_DIR, "tiles", "images")
 META_DIR = os.path.join(PROJECT_DIR, "metadata")
-
-os.makedirs(OUT_DIR, exist_ok=True)
-os.makedirs(META_DIR, exist_ok=True)
-
-TILE_SIZE = 256
-STRIDE = 192
 VALID_EXTS = {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"}
-
-def imread_unicode(path, flags=cv2.IMREAD_COLOR):
-    if not os.path.exists(path):
-        return None
-    data = np.fromfile(path, dtype=np.uint8)
-    if data.size == 0:
-        return None
-    return cv2.imdecode(data, flags)
-
-def imwrite_unicode(path, image):
-    ext = os.path.splitext(path)[1]
-    if ext == "":
-        ext = ".png"
-        path = path + ext
-    ok, buffer = cv2.imencode(ext, image)
-    if ok:
-        buffer.tofile(path)
-    return ok
 
 print("BASE_DIR:", BASE_DIR)
 print("PROJECT_DIR:", PROJECT_DIR)
@@ -60,29 +38,43 @@ for filename in sorted(os.listdir(INPUT_DIR)):
     h, w = img.shape[:2]
     page_id = os.path.splitext(filename)[0]
 
-    for y in range(0, h - TILE_SIZE + 1, STRIDE):
-        for x in range(0, w - TILE_SIZE + 1, STRIDE):
-            tile = img[y:y + TILE_SIZE, x:x + TILE_SIZE]
-            tile_name = f"{page_id}__x{x:04d}_y{y:04d}.png"
-            tile_path = os.path.join(OUT_DIR, tile_name)
+    for zl in ZOOM_LEVELS:
+        out_dir = os.path.join(PROJECT_DIR, "tiles", "images", zl.name)
+        os.makedirs(out_dir, exist_ok=True)
 
-            ok = imwrite_unicode(tile_path, tile)
-            if not ok:
-                print(f"No se pudo guardar tile: {tile_path}")
-                continue
+        ys = compute_tile_positions(h, zl)
+        xs = compute_tile_positions(w, zl)
 
-            rows.append({
-                "tile_name": tile_name,
-                "tile_path": tile_path,
-                "page_id": page_id,
-                "x0": x,
-                "y0": y,
-                "tile_size": TILE_SIZE,
-                "page_width": w,
-                "page_height": h
-            })
+        for y in ys:
+            for x in xs:
+                tile = extract_tile_from_image(img, x, y, zl)
+                tile_name = f"{page_id}__x{x:04d}_y{y:04d}.png"
+                tile_path = os.path.join(out_dir, tile_name)
+
+                ok = imwrite_unicode(tile_path, tile)
+                if not ok:
+                    print(f"No se pudo guardar tile: {tile_path}")
+                    continue
+
+                rows.append({
+                    "tile_name": tile_name,
+                    "tile_path": tile_path,
+                    "page_id": page_id,
+                    "zoom_level": zl.name,
+                    "x0": x,
+                    "y0": y,
+                    "crop_size": zl.crop_size,
+                    "tile_size": zl.tile_size,
+                    "stride": zl.stride,
+                    "page_width": w,
+                    "page_height": h,
+                })
 
 df = pd.DataFrame(rows)
 df.to_csv(os.path.join(META_DIR, "tiles_index.csv"), index=False)
 
-print(f"Tiles generados: {len(df)}")
+for zl in ZOOM_LEVELS:
+    count = int((df["zoom_level"] == zl.name).sum()) if len(df) else 0
+    print(f"Tiles {zl.name} (crop={zl.crop_size}): {count}")
+
+print(f"Tiles totales: {len(df)}")

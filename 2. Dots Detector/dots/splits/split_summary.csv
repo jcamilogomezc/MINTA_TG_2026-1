@@ -1,4 +1,10 @@
-split,num_pages,num_tiles,pages
-train,1,210,IMG_0576_final
-val,1,210,IMG_0577_final
-test,1,255,IMG_0575_final
+split,zoom_level,num_pages,num_tiles,pages
+train,z0,1,240,IMG_0576_final
+train,z1,1,56,IMG_0576_final
+train,z2,1,16,IMG_0576_final
+val,z0,1,240,IMG_0577_final
+val,z1,1,64,IMG_0577_final
+val,z2,1,16,IMG_0577_final
+test,z0,1,288,IMG_0575_final
+test,z1,1,72,IMG_0575_final
+test,z2,1,20,IMG_0575_final

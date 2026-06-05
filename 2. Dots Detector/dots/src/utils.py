@@ -17,6 +17,21 @@ CLASS_ID_TO_NAME = {
 
 CLASS_NAME_TO_ID = {v: k for k, v in CLASS_ID_TO_NAME.items()}
 
+# Valores para visualización (no usar en entrenamiento ni métricas).
+PREVIEW_CLASS_VALUES = {
+    0: 0,
+    1: 127,
+    2: 255,
+}
+
+MASK_COLOR_BGR = {
+    0: (0, 0, 0),
+    1: (0, 0, 255),
+    2: (255, 0, 0),
+}
+
+DEFAULT_MASK_DILATE = 4
+
 def ensure_dir(path):
     os.makedirs(path, exist_ok=True)
     return path
@@ -62,6 +77,55 @@ def parse_tile_name(tile_name):
         "x0": int(match.group("x")),
         "y0": int(match.group("y")),
     }
+
+def _dilate_class_pixels(mask, class_id, dilate_px):
+    if dilate_px <= 0:
+        return mask == class_id
+
+    binary = np.where(mask == class_id, 255, 0).astype(np.uint8)
+    if not np.any(binary):
+        return np.zeros(mask.shape, dtype=bool)
+
+    k = dilate_px * 2 + 1
+    kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))
+    dilated = cv2.dilate(binary, kernel)
+    return dilated > 0
+
+
+def mask_to_preview(mask, dilate_px=DEFAULT_MASK_DILATE):
+    preview = np.zeros(mask.shape[:2], dtype=np.uint8)
+    preview[mask == 0] = PREVIEW_CLASS_VALUES[0]
+
+    for class_id in (1, 2):
+        region = _dilate_class_pixels(mask, class_id, dilate_px)
+        preview[region] = PREVIEW_CLASS_VALUES[class_id]
+
+    return preview
+
+
+def mask_to_color(mask, dilate_px=DEFAULT_MASK_DILATE):
+    color = np.zeros((mask.shape[0], mask.shape[1], 3), dtype=np.uint8)
+    color[mask == 0] = MASK_COLOR_BGR[0]
+
+    for class_id in (1, 2):
+        region = _dilate_class_pixels(mask, class_id, dilate_px)
+        color[region] = MASK_COLOR_BGR[class_id]
+
+    return color
+
+
+def save_mask_visualizations(mask, base_path_without_ext, dilate_px=DEFAULT_MASK_DILATE):
+    """Guarda máscara con IDs de clase, preview en escala de grises y versión a color."""
+    imwrite_unicode(base_path_without_ext + ".png", mask)
+    imwrite_unicode(
+        base_path_without_ext + "_preview.png",
+        mask_to_preview(mask, dilate_px=dilate_px),
+    )
+    imwrite_unicode(
+        base_path_without_ext + "_color.png",
+        mask_to_color(mask, dilate_px=dilate_px),
+    )
+
 
 def make_overlay_multiclass(image, mask, alpha=0.30):
     if image is None or mask is None:
@@ -111,7 +175,11 @@ def connected_components_to_df_by_class(mask, class_id, min_area=5, max_area=500
 
     return pd.DataFrame(rows)
 
-def merge_tiles_average_multiclass(page_group_df, pred_probs_dir, num_classes):
+def merge_tiles_average_multiclass(page_group_df, pred_probs_dir, num_classes, zoom=None):
+    if zoom is not None:
+        from multiscale import merge_tiles_probs_to_page
+        return merge_tiles_probs_to_page(page_group_df, pred_probs_dir, num_classes, zoom)
+
     page_width = int(page_group_df["page_width"].iloc[0])
     page_height = int(page_group_df["page_height"].iloc[0])
 
@@ -124,14 +192,24 @@ def merge_tiles_average_multiclass(page_group_df, pred_probs_dir, num_classes):
         tile_name = row["tile_name"]
         x0 = int(row["x0"])
         y0 = int(row["y0"])
+        crop_size = int(row.get("crop_size", row.get("tile_size", 256)))
 
         npy_name = os.path.splitext(tile_name)[0] + ".npy"
         prob_path = os.path.join(pred_probs_dir, npy_name)
         if not os.path.exists(prob_path):
             continue
 
-        probs = np.load(prob_path)  # [C, H, W]
+        probs = np.load(prob_path)
         _, h, w = probs.shape
+
+        if crop_size != w or crop_size != h:
+            resized = np.zeros((num_classes, crop_size, crop_size), dtype=np.float32)
+            for c in range(num_classes):
+                resized[c] = cv2.resize(
+                    probs[c], (crop_size, crop_size), interpolation=cv2.INTER_LINEAR
+                )
+            probs = resized
+            h = w = crop_size
 
         y1 = min(y0 + h, page_height)
         x1 = min(x0 + w, page_width)

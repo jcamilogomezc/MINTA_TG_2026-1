@@ -24,7 +24,7 @@ def resolve_image_path(path, images_dir):
     return path
 
 class BrailleSegDataset(Dataset):
-    def __init__(self, split_file, mask_dir, images_dir=None, use_rgb=False):
+    def __init__(self, split_file, mask_dir, images_dir=None, use_rgb=False, label_mode="multiclass"):
         with open(split_file, "r", encoding="utf-8") as f:
             raw_paths = [x.strip() for x in f.read().splitlines() if x.strip()]
 
@@ -39,8 +39,12 @@ class BrailleSegDataset(Dataset):
         if len(self.image_paths) == 0:
             raise FileNotFoundError(f"No hay imágenes válidas en el split: {split_file}")
 
+        if label_mode not in ("multiclass", "punto_only"):
+            raise ValueError(f"label_mode desconocido: {label_mode}")
+
         self.mask_dir = mask_dir
         self.use_rgb = use_rgb
+        self.label_mode = label_mode
 
     def __len__(self):
         return len(self.image_paths)
@@ -69,6 +73,9 @@ class BrailleSegDataset(Dataset):
         mask = imread_unicode(mask_path, cv2.IMREAD_GRAYSCALE)
         if mask is None:
             mask = np.zeros((h, w), dtype=np.uint8)
+
+        if self.label_mode == "punto_only":
+            mask = np.where(mask == 1, 1, 0).astype(np.uint8)
 
         mask = mask.astype(np.int64)
 

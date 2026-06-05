@@ -1,0 +1,37 @@
+{
+  "source_csv": "IMG_0577_final_points_z0",
+  "raw_detections": 2666,
+  "after_area_and_dedup": 2264,
+  "assigned_to_grid": 2237,
+  "after_conflict_resolution": 2200,
+  "removed_false_positives": 34,
+  "removed_duplicates": 3,
+  "braille_cells": 1244,
+  "puntos_input": 1298,
+  "huecos_input": 1079,
+  "corners": {
+    "top_left": {
+      "x": 220.67051794578646,
+      "y": 298.637564272112
+    },
+    "top_right": {
+      "x": 2602.0061479802075,
+      "y": 298.637564272112
+    },
+    "bottom_left": {
+      "x": 220.67051794578646,
+      "y": 2789.7351478578826
+    },
+    "bottom_right": {
+      "x": 2602.0061479802075,
+      "y": 2789.7351478578826
+    }
+  },
+  "grid": {
+    "x_pitch": 18.699999999999932,
+    "y_pitch": 24.050000000000068,
+    "n_col_centers": 146,
+    "n_row_centers": 125
+  },
+  "transcription": "      k a\"\"k'baa;'a'a,,\"\"aa\"b ”“k'a'\"\"',  b, í ,\" '\"a'\"-\" \"'''b\"a - b-a '\"”',aaak-” a,',\"a;b oao,c“; , :a,aa',-l,kia,'k;'  ,b; , b,a,,a a \"\"baaw\";c\"ú',akaa akkbb;;  a  i\"''\" aa\";!'“a'''a,  a -'“ :',;-;',a\",\"--\"'a a\", '' 'num b .\"  ',  ,\"- ”\" ''e'     \" \"h'” a-':!c 'c-\"\"   -  -\"\"    ,   “  \" \"-\" ”\"'\"'c a!\"cí,, hí  \"     ' ' :    r!c a !,; ,aa'aúab ',' ”   ,í     ,ah     b a;.”,  aa a\"  'b , ,   ,  b  ,a     bakla   ai a, .',  bba   a    ,    ,a\"\"k\"' b aa”b' -  cb ; a,',\"     ai ka' ' \"\" \"a-:\" k ;,  í k  '  a ; \"\"\"c\"”\"'“   '”, i'    í \"\"í\"''  ,   ---   '”-\" \" ' \"'\" '\" ”\" ''\" i  ”:  -    ” \"  'm  '' \"   ' ' \"     p-a!,, -“  . ,  \"'         !a! l ,;a! ekiala  a   a        ,      k  ,; laba  al ,akk   a,        k  ,  ,,a,,  ,”a'k,  ;  ,a aa   a   ;  a   ',,; \"\"aaa 'kk ,\"ae  i,a a i    b  \"   a   ka  '\"' ” -”\" “”'\"'''  '    \"''  \" ''a\"\"    \" '    \"  ' -'' -'   ,     '        ”'    '     \"    \" :';  ,   '\"  bk   a                 b ;a   k  a ,,l,s             ,    a       a  bb, a            k ,                a    -    “  k'“”'   ,,             , '\"      '   \"                     \"   \"       \"        \"  \"        '"
+}

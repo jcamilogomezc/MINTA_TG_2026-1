@@ -1,0 +1,15 @@
+{
+  "run_id": "run_002",
+  "run_dir": "d:\\Documentos\\Universidad\\MINTA\\Semestres\\2\\TG\\MINTA_TG_2026-1\\2. Dots Detector\\dots\\models\\run_002",
+  "zoom_levels": {
+    "z0": {
+      "best_val_loss": 0.044569810604055723
+    },
+    "z1": {
+      "best_val_loss": 0.07168149575591087
+    },
+    "z2": {
+      "best_val_loss": 0.21432951092720032
+    }
+  }
+}

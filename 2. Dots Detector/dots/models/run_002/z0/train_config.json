@@ -1,0 +1,20 @@
+{
+  "run_id": "run_002",
+  "run_dir": "d:\\Documentos\\Universidad\\MINTA\\Semestres\\2\\TG\\MINTA_TG_2026-1\\2. Dots Detector\\dots\\models\\run_002",
+  "zoom_level": "z0",
+  "crop_size": 256,
+  "tile_size": 256,
+  "stride": 192,
+  "use_rgb": false,
+  "batch_size": 16,
+  "epochs": 50,
+  "lr": 0.001,
+  "num_workers": 2,
+  "device": "cuda",
+  "num_classes": 3,
+  "class_names": [
+    "background",
+    "punto_braille",
+    "hueco_braille"
+  ]
+}
