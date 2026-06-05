@@ -1,0 +1,5 @@
+Hola. Este es un archivo de prueba para el módulo de síntesis de voz en español.
+
+El sistema convierte texto escrito en audio, lo que permite que personas con discapacidad visual accedan al contenido transcrito desde Braille.
+
+Este módulo forma parte de un proyecto de inclusión digital orientado a facilitar el acceso a documentos en Braille.
