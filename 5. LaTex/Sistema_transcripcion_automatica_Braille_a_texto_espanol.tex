@@ -1,0 +1,855 @@
+\documentclass[journal]{IEEEtai}
+
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{cite}
+\usepackage[colorlinks,urlcolor=blue,linkcolor=blue,citecolor=blue]{hyperref}
+\usepackage[nameinlink,capitalize,spanish]{cleveref}
+\crefname{figure}{fig.}{figs.}
+\Crefname{figure}{Fig.}{Figs.}
+\crefname{table}{tabla}{tablas}
+\Crefname{table}{Tabla}{Tablas}
+\addto\captionsspanish{\renewcommand{\tablename}{Tabla}}
+\usepackage{color,array}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{subcaption}
+\usepackage{tabularx}
+\usepackage{ragged2e}
+\usepackage{placeins}
+\usepackage{float}
+\usepackage{stfloats}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.misc,calc}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\colfig}[1]{%
+  \includegraphics[width=\columnwidth,height=0.24\textheight,keepaspectratio]{#1}}
+\newcommand{\subfig}[1]{%
+  \includegraphics[width=\linewidth,height=0.20\textheight,keepaspectratio]{#1}}
+\newcommand{\casoimg}[1]{%
+  \includegraphics[width=\linewidth,height=0.08\textheight,keepaspectratio]{#1}}
+\newcommand{\zentab}[1]{%
+  \centering\tablefont\setlength{\tabcolsep}{5pt}%
+  \renewcommand{\arraystretch}{1.08}%
+  \begin{tabular}{@{}c c c c c@{}}#1\end{tabular}}
+\newcommand{\classzentab}[1]{%
+  \centering\tablefont\setlength{\tabcolsep}{6pt}%
+  \renewcommand{\arraystretch}{1.08}%
+  \begin{tabular}{@{}l c c c@{}}#1\end{tabular}}
+\newcommand{\evalfig}[1]{%
+  \centering\resizebox{0.92\columnwidth}{!}{\includegraphics{#1}}}
+
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{3}
+\setcounter{totalnumber}{6}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+
+\setcounter{page}{1}
+
+\makeatletter
+\def\@maketitle{%
+  \newpage
+  \bgroup
+  \par\vskip\IEEEtitletopspace\vskip\IEEEtitletopspaceextra
+  \centering
+  {\LARGE
+  Sistema de transcripci\'on autom\'atica de Braille a texto\\[0.15em]
+  en espa\~nol mediante redes neuronales y\\[0.15em]
+  procesamiento de imagen\par}%
+  \vskip0.7em
+  {\large\itshape Informe Final de Trabajo de Grado\par}%
+  \vskip1.1em
+  {\normalsize
+  Juan Camilo G\'omez Cano, \textit{Estudiante, Maestr\'ia en Inteligencia Artificial}\\[0.45em]
+  Francisco Carlos Calder\'on Bocanegra, \textit{Ph.D., Facultad de Ingenier\'ia}\par}%
+  \vskip0.5em
+  \par\egroup
+}
+\makeatother
+
+\begin{document}
+
+\title{}
+\author{}
+
+\markboth{Informe Final de Trabajo de Grado, Maestr\'ia en Inteligencia Artificial, Pontificia Universidad Javeriana, 2026}%
+{J. C. G\'omez y F. C. Calder\'on: Transcripci\'on de Braille a Texto en Espa\~nol}
+
+\maketitle
+
+\begin{abstract}
+Este informe presenta los resultados del desarrollo de un prototipo para transcribir texto Braille f\'isico a espa\~nol a partir de fotograf\'ias. El trabajo se enmarca en la necesidad de tecnolog\'ias inclusivas para personas con discapacidad visual en Colombia. Tras revisar material Braille f\'isico---incluido el de la Biblioteca Virgilio Barco---se identificaron tres escenarios de complejidad creciente: \textbf{caso~a} (puntos en un solo lado y hoja blanca), \textbf{caso~b} (puntos en ambos lados) y \textbf{caso~c} (coexistencia con impresi\'on en tinta). La literatura revisada suele abordar el caso~a; este proyecto prioriz\'o el caso~b, m\'as frecuente en la pr\'actica y poco cubierto por el estado del arte, dejando el caso~c fuera del alcance. Se implement\'o un flujo modular compuesto por: (i)~rectificaci\'on geom\'etrica de hojas Braille, (ii)~detecci\'on de puntos y huecos mediante una red U-Net multiescala entrenada en PyTorch, (iii)~transcripci\'on geom\'etrica al alfabeto Braille espa\~nol, (iv)~s\'intesis de voz en espa\~nol mediante un m\'odulo TTS basado en \textit{edge-tts}, y (v)~una aplicaci\'on web para captura de im\'agenes desde dispositivos m\'oviles. Se capturaron 233 p\'aginas rectificadas y se etiquetaron manualmente 8\,843 instancias (4\,387 puntos en relieve y 4\,456 huecos de celda), a partir de las cuales se generaron 1\,012 mosaicos multiescala. Se entren\'o primero un modelo binario de detecci\'on de puntos en relieve y, posteriormente, un modelo multiclase que tambi\'en segmenta huecos de celda. El modelo multiclase alcanz\'o p\'erdidas de validaci\'on de 0{,}045, 0{,}072 y 0{,}214 en z0, z1 y z2. En pruebas sobre el conjunto de prueba (308 puntos en relieve y 1\,977 huecos), el modelo multiclase (z0) obtuvo F1 macro de 0{,}65 y exactitud de 0{,}57 en el escenario del caso~b; el modelo inicial alcanz\'o F1 de 0{,}65 con z0+z1 y mayor exactitud (0{,}93), condiciones cercanas al caso~a. Se documentan los avances alcanzados y las l\'ineas de trabajo futuro del prototipo.
+\end{abstract}
+
+\begin{IEEEImpStatement}
+La discapacidad visual afecta a m\'as de 1,9 millones de colombianos. Herramientas que transcriban Braille f\'isico a texto en espa\~nol pueden reducir barreras de comunicaci\'on entre personas videntes y no videntes. Este proyecto avanza hacia ese objetivo con un enfoque h\'ibrido de visi\'on por computador y aprendizaje profundo, adaptado a condiciones reales de captura con tel\'efono m\'ovil y orientado al escenario m\'as habitual en material f\'isico consultado---puntos en ambos lados de la hoja---, poco abordado por el estado del arte. El prototipo demuestra la viabilidad t\'ecnica de detectar puntos Braille y reconstruir celdas en espa\~nol. Los m\'odulos desarrollados constituyen una base reutilizable para asistentes accesibles en educaci\'on, bibliotecas y entornos cotidianos.
+\end{IEEEImpStatement}
+
+\begin{IEEEkeywords}
+Accesibilidad, aprendizaje profundo, Braille, procesamiento de imagen, reconocimiento de patrones, espa\~nol, discapacidad visual.
+\end{IEEEkeywords}
+
+\section{Introducci\'on}
+\IEEEPARstart{E}{n} Colombia, la discapacidad visual representa el 62{,}17\,\% del total de personas con discapacidad y el 7{,}1\,\% de la poblaci\'on nacional, seg\'un el Censo de 2018~\cite{dane2018}. El sistema Braille sigue siendo la principal herramienta de lectura y escritura para esta poblaci\'on; sin embargo, su uso cotidiano enfrenta barreras cuando personas videntes deben interpretar documentos impresos en relieve. Los avances en visi\'on por computador y aprendizaje profundo han impulsado sistemas de reconocimiento \'optico de Braille (OBR, por sus siglas en ingl\'es) con altos desempe\~nos en ingl\'es y \'arabe~\cite{alsalman2021,baumgartner2020,revelli2022}, pero existe escasa evidencia aplicada al espa\~nol latinoamericano en condiciones no controladas.
+
+Este trabajo de grado, propuesto inicialmente en~\cite{gomez2020propuesta}, plante\'o desarrollar un asistente inteligente capaz de traducir Braille f\'isico a texto en espa\~nol mediante redes neuronales y procesamiento de imagen. La pregunta de investigaci\'on fue: \textit{\textquestiondown C\'omo puede un modelo basado en redes neuronales profundas y procesamiento de im\'agenes traducir de manera eficiente el sistema Braille f\'isico a texto en espa\~nol comprensible?}
+
+El presente informe documenta el trabajo realizado entre la formulaci\'on de la propuesta y la entrega final. Se reportan los m\'odulos implementados, el conjunto de datos construido, los experimentos de entrenamiento y los resultados obtenidos en las pruebas de evaluaci\'on.
+
+La contribuci\'on principal de este trabajo es un \textit{pipeline} modular y documentado que aborda un problema poco estudiado en espa\~nol: la lectura autom\'atica de Braille impreso en papel con c\'amara de tel\'efono. Cada etapa puede evolucionar de forma independiente, lo que facilita extensiones futuras en trabajos posteriores.
+
+\section{Marco de Referencia}
+La propuesta inicial identific\'o trabajos relevantes en OBR basados en redes convolucionales profundas, detecci\'on de objetos en m\'oviles y flujos imagen--texto--voz~\cite{alsalman2021,baumgartner2020,revelli2022,choudhury2018,moise2017}. En conjunto, evidencian una transici\'on de soluciones basadas en hardware hacia sistemas de inteligencia artificial distribuida, con posibilidad de adaptaci\'on a distintos alfabetos.
+
+Para el contexto espa\~nol se consider\'o el \textit{Braille-Iberoamericano Dataset} de Roboflow~\cite{hurtado2024}, con 4\,656 im\'agenes etiquetadas para detecci\'on de objetos. Sin embargo, durante la ejecuci\'on se opt\'o por construir un conjunto propio a partir de capturas f\'isicas de hojas Braille, con el fin de reflejar condiciones reales de iluminaci\'on, textura del papel y \'angulo de la c\'amara. Esta decisi\'on prioriz\'o la fidelidad al escenario de uso real con capturas desde tel\'efono m\'ovil.
+
+Baumg\"artner \textit{et al.}~\cite{baumgartner2020} demostraron que redes de detecci\'on y secuencias CNN--LSTM con atenci\'on pueden operar en tel\'efonos m\'oviles para OBR, lo que motiv\'o el desarrollo paralelo de la aplicaci\'on web de captura en este proyecto. Revelli \textit{et al.}~\cite{revelli2022} integraron reconocimiento, traducci\'on y s\'intesis de voz en un flujo de bajo costo, referencia que motiv\'o el m\'odulo TTS desarrollado en este trabajo. Por su parte, AlSalman \textit{et al.}~\cite{alsalman2021} reportaron precisiones superiores al 99\,\% con DCNN y segmentaci\'on autom\'atica de celdas en un contexto multiling\"ue, evidenciando el potencial de las arquitecturas convolucionales cuando existe un dataset amplio y homog\'eneo.
+
+\subsection{Casos observados en hojas Braille f\'isicas}
+Durante la revisi\'on de materiales Braille disponibles se identificaron tres escenarios recurrentes en hojas f\'isicas, con distinto nivel de complejidad para la extracci\'on autom\'atica de puntos (\Cref{fig:casos_braille}).
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}{0.32\columnwidth}
+\centering
+\casoimg{figures/fig_caso_a.jpg}
+\caption{Caso a.\label{fig:caso_a}}
+\end{subfigure}\hfill
+\begin{subfigure}{0.32\columnwidth}
+\centering
+\casoimg{figures/fig_caso_b.jpeg}
+\caption{Caso b.\label{fig:caso_b}}
+\end{subfigure}\hfill
+\begin{subfigure}{0.32\columnwidth}
+\centering
+\casoimg{figures/fig_caso_c.jpg}
+\caption{Caso c.\label{fig:caso_c}}
+\end{subfigure}
+\caption{Tres escenarios observados en hojas Braille f\'isicas.\label{fig:casos_braille}}
+\end{figure}
+
+\begin{description}[leftmargin=1.15cm,labelwidth=0.95cm,align=left,itemsep=0.25em]
+\item[\textbf{a)}] Los puntos Braille se encuentran solo en un lado de la hoja. El soporte es completamente blanco y no presenta impresi\'on en tinta que dificulte la extracci\'on del punto. Es el escenario m\'as sencillo y el m\'as abordado en la literatura revisada; los algoritmos implementados en este trabajo funcionan bien bajo estas condiciones.
+\item[\textbf{b)}] Los puntos Braille aparecen en ambos lados de la hoja, lo que presenta al modelo el reto de distinguir entre un relieve y un hueco en el papel. El desarrollo del proyecto se enfoc\'o en este escenario, aun por encima de lo planteado inicialmente en la propuesta, porque al revisar los distintos materiales Braille disponibles result\'o m\'as frecuente que el caso~a.
+\item[\textbf{c)}] Los puntos Braille coexisten con impresi\'on en tinta---letras o dise\~nos---y la hoja no es completamente blanca. Adicionalmente puede combinarse con puntos en ambos lados del papel. Se considera el escenario m\'as retador y, por ello, se deja para trabajos futuros.
+\end{description}
+
+En s\'intesis, el trabajo se enfoca en el \textbf{caso b}: hojas con puntos en ambos lados del papel y distinci\'on entre relieve y hueco. No obstante, la detecci\'on de puntos depende tambi\'en de condiciones de captura que no est\'an ligadas al tipo de hoja Braille, sino al protocolo con el que se fotograf\'ia el documento. Para que el flujo de rectificaci\'on y segmentaci\'on funcione de forma confiable, se asumieron las siguientes condiciones operativas:
+
+\begin{itemize}[leftmargin=*,itemsep=0.2em]
+\item \textbf{Hoja:} papel blanco sin tinta impresa, colocado de manera plana sobre una superficie.
+\item \textbf{Fondo:} la hoja debe apoyarse sobre un fondo de color distinto que permita diferenciarla claramente del soporte.
+\item \textbf{Captura:} la fotograf\'ia no debe tomarse de forma completamente perpendicular a la hoja, sino con un \'angulo que genere sombras sobre los puntos en relieve; deben ser visibles las cuatro esquinas del documento y la hoja debe orientarse en sentido vertical.
+\item \textbf{Iluminaci\'on:} la escena debe contar con iluminaci\'on clara; se recomienda usar el flash del dispositivo para lograr una incidencia de luz desde la parte inferior de la hoja hacia la superior.
+\end{itemize}
+
+Si alguno de estos aspectos no se cumple, la captura y la detecci\'on de puntos pueden degradarse o fallar. Ejemplos frecuentes incluyen mala iluminaci\'on, un \'angulo de c\'amara que no produce sombras discernibles, o un fondo que se confunde con el color de la hoja y dificulta la segmentaci\'on del borde. Estos escenarios quedan fuera del alcance de los objetivos definidos en este trabajo, que priorizan el caso~b bajo el protocolo de captura descrito.
+
+\Cref{fig:captura} esquematiza la disposici\'on recomendada para tomar la fotograf\'ia, vista desde arriba de la escena.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  scale=0.86, transform shape,
+  lbl/.style={font=\scriptsize, align=center},
+  arr/.style={-{Stealth[length=1.4mm]}, thick},
+  every node/.style={transform shape}
+]
+\fill[blue!18] (-2.35,-2.15) rectangle (2.35,2.55);
+\node[lbl] at (0,-2.28) {Fondo contrastante};
+
+\fill[white, draw=black, line width=0.55pt] (-0.55,0.55) rectangle (0.55,2.45);
+\node[lbl, right] at (0.72,1.55) {Hoja blanca\\orientaci\'on vertical};
+
+\foreach \p in {(-0.55,0.55), (0.55,0.55), (0.55,2.45), (-0.55,2.45)} {
+  \fill[red!75] \p circle (1.5pt);
+}
+\node[lbl, left] at (-1.05,1.55) {Cuatro esquinas\\en encuadre};
+
+\foreach \x/\y in {-0.18/1.05, 0.12/1.05, -0.12/1.65, 0.18/1.65, 0.0/2.05} {
+  \fill[gray!45] (\x,\y+0.08) circle (0.05);
+  \fill[gray!12, draw=gray!55, line width=0.25pt] (\x,\y) circle (0.05);
+}
+\node[lbl] at (0.0,1.25) {Puntos con sombra};
+
+\draw[fill=gray!28, draw=black, line width=0.45pt, rounded corners=2pt]
+  (-0.38,-1.82) rectangle (0.38,-1.22);
+\fill[black] (0,-1.52) circle (0.065);
+\node[lbl] at (1.05,-1.52) {C\'amara m\'ovil\\debajo de la hoja};
+
+\draw[dashed, gray!65, line width=0.45pt] (0,-1.42) -- (-0.55,0.55);
+\draw[dashed, gray!65, line width=0.45pt] (0,-1.42) -- (0.55,0.55);
+\draw[dashed, gray!65, line width=0.45pt] (0,-1.42) -- (-0.55,2.45);
+\draw[dashed, gray!65, line width=0.45pt] (0,-1.42) -- (0.55,2.45);
+\node[lbl] at (-1.35,-0.95) {\'Angulo oblicuo\\(no perpendicular)};
+
+\draw[arr, orange!85!black] (-0.45,-1.18) -- (-0.25,0.45);
+\draw[arr, orange!85!black] (0,-1.15) -- (0,0.55);
+\draw[arr, orange!85!black] (0.45,-1.18) -- (0.25,0.45);
+\node[lbl, left] at (-1.55,0.15) {Flash\\(abajo $\rightarrow$ arriba)};
+
+\node[lbl, font=\footnotesize] at (0,2.68) {Vista superior};
+\end{tikzpicture}
+\caption{Protocolo de captura en vista superior: hoja vertical sobre fondo contrastante, c\'amara ubicada debajo del documento con \'angulo oblicuo, flash ascendente y cuatro esquinas visibles en el encuadre.\label{fig:captura}}
+\end{figure}
+
+\FloatBarrier
+\section{Objetivos y Alcance del Trabajo}
+\subsection{Objetivo general}
+Desarrollar un prototipo funcional de asistente inteligente capaz de traducir texto Braille a texto en espa\~nol mediante t\'ecnicas de inteligencia artificial.
+
+\textbf{Avance:} se desarrollaron prototipos modulares operativos de preprocesamiento, detector neuronal, transcriptor, s\'intesis de voz y captura web como base del asistente propuesto.
+
+\subsection{Objetivos espec\'ificos}
+
+\begin{table}[H]
+\caption{Resultados en objetivos espec\'ificos\label{tab:objetivos}}
+\centering
+\tablefont
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}Y Y@{}}
+\toprule
+\textbf{Objetivo} & \textbf{Resultado} \\
+\midrule
+Segmentaci\'on y extracci\'on de celdas bajo distintas condiciones & Rectificaci\'on de 233 hojas; 4\,387 puntos en relieve y 4\,456 huecos de celda etiquetados manualmente \\
+Modelo multiclase Braille espa\~nol $\rightarrow$ texto & Modelo inicial binario (solo puntos) y modelo multiclase (puntos + huecos) con transcripci\'on geom\'etrica \\
+Integraci\'on con s\'intesis de voz (TTS) & Prototipo CLI operativo con \textit{edge-tts} (voz neural en espa\~nol, salida MP3) \\
+Evaluaci\'on del desempe\~no del modelo & Exactitud, precisi\'on, recall, F1 macro y matrices de confusi\'on sobre el conjunto de prueba \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\Cref{tab:objetivos} resume el trabajo realizado sobre cada objetivo espec\'ifico planteado en la propuesta.
+
+\subsection{Entregables del cronograma}
+
+\begin{table}[H]
+\caption{Resultados por entregable del proyecto\label{tab:entregables}}
+\centering
+\tablefont
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}c Y Y@{}}
+\toprule
+\textbf{ID} & \textbf{Entregable} & \textbf{Resultado} \\
+\midrule
+E1 & Revisi\'on bibliogr\'afica & Documento de propuesta \\
+E2 & Dataset Braille-ES & 233 p\'aginas rectificadas; 8\,843 anotaciones (4\,387 puntos y 4\,456 huecos) \\
+E3 & Modelo de reconocimiento & U-Net multiescala (modelo binario inicial y modelo multiclase final) entrenada y evaluada \\
+E4 & Sistema de transcripci\'on & M\'odulos de transcripci\'on, TTS y app web de captura \\
+E5 & Evaluaci\'on y cierre & Pruebas de segmentaci\'on e informe final \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\Cref{tab:entregables} relaciona los entregables E1--E5 definidos en la propuesta con los resultados obtenidos.
+
+\section{Arquitectura del Sistema}
+El sistema se dise\~n\'o como un flujo secuencial de cinco etapas, ilustrado en \Cref{fig:arquitectura}:
+
+\begin{figure}[H]
+\centering
+\footnotesize
+\begin{tikzpicture}[
+  node distance=0.38cm and 0.15cm,
+  box/.style={draw, rounded corners, align=center, minimum width=1.85cm, minimum height=0.55cm, font=\scriptsize},
+  arr/.style={-{Stealth[length=1.5mm]}, thick}
+]
+\node[box] (cap) {Captura\\m\'ovil / HEIC};
+\node[box, below=of cap] (rec) {Rectificaci\'on\\geom\'etrica};
+\node[box, below=of rec] (det) {U-Net\\multiescala};
+\node[box, below=of det] (tra) {Transcripci\'on\\Braille ES};
+\node[box, below=of tra] (out) {Texto / voz\\(TTS)};
+\draw[arr] (cap) -- (rec);
+\draw[arr] (rec) -- (det);
+\draw[arr] (det) -- (tra);
+\draw[arr] (tra) -- (out);
+\end{tikzpicture}
+\caption{Arquitectura general del prototipo modular de transcripci\'on Braille a texto en espa\~nol.\label{fig:arquitectura}}
+\end{figure}
+
+\begin{enumerate}
+\item \textbf{Captura:} fotograf\'ia de la hoja Braille desde c\'amara m\'ovil o archivo HEIC/JPEG.
+\item \textbf{Rectificaci\'on:} detecci\'on de bordes y transformaci\'on de perspectiva para obtener una vista cenital.
+\item \textbf{Detecci\'on de puntos:} inferencia multiescala con U-Net para localizar puntos elevados y posiciones de hueco.
+\item \textbf{Transcripci\'on:} ajuste de rejilla Braille, asignaci\'on de puntos a celdas y mapeo al alfabeto espa\~nol.
+\item \textbf{Salida:} texto en espa\~nol y audio mediante s\'intesis de voz neuronal en espa\~nol.
+\end{enumerate}
+
+Los componentes se organizaron en cinco m\'odulos funcionales: experimentos iniciales de procesamiento, detector neuronal de puntos, transcriptor geom\'etrico, s\'intesis de voz (TTS) y servicio de captura m\'ovil. Cada m\'odulo puede ejecutarse de forma independiente, lo que facilit\'o el desarrollo iterativo del prototipo.
+
+\subsection{Stack tecnol\'ogico}
+
+\begin{table}[H]
+\caption{Stack tecnol\'ogico del prototipo\label{tab:stack}}
+\centering
+\tablefont
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}p{0.34\columnwidth} Y@{}}
+\toprule
+\textbf{Capa} & \textbf{Tecnolog\'ias} \\
+\midrule
+Visi\'on cl\'asica & OpenCV, NumPy, morfolog\'ia, RANSAC, DBSCAN \\
+Aprendizaje profundo & PyTorch, U-Net personalizada, CUDA \\
+Anotaci\'on & AnyLabeling (puntos y etiquetas JSON) \\
+Transcripci\'on & Pandas, Scikit-learn, diccionario Braille ES \\
+Despliegue web & React, Vite, FastAPI, Docker, Nginx \\
+S\'intesis de voz & \textit{edge-tts}, voz neural \texttt{es-MX-DaliaNeural}, salida MP3 \\
+Segmentaci\'on (exp.) & SAM2.1 (evaluado, no adoptado) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\Cref{tab:stack} resume las principales tecnolog\'ias empleadas.
+
+\section{Metodolog\'ia e Implementaci\'on}
+
+\subsection{Preprocesamiento de im\'agenes}
+Se evaluaron dos enfoques para aislar la hoja Braille y rectificar la perspectiva de las capturas:
+
+\textbf{Detecci\'on cl\'asica de esquinas.} M\'etodos basados en Canny y aproximaci\'on poligonal (PolyDP) estiman las cuatro esquinas de la hoja y aplican transformaci\'on de perspectiva para obtener una vista cenital.
+
+\textbf{Segmentaci\'on con SAM2.} Se prob\'o SAM2.1 Hiera-Large como alternativa sem\'antica basada en m\'ascaras de la hoja.
+
+El procesador adoptado fue la \textbf{detecci\'on cl\'asica} (Canny--PolyDP), seleccionada por su rapidez y bajo costo computacional frente a SAM2, que introduce dependencias pesadas y tiempos de inferencia elevados para un despliegue m\'ovil. Con este procesador se rectificaron 233 p\'aginas desde capturas HEIC/JPEG de tel\'efono m\'ovil.
+
+\subsubsection{Detecci\'on de esquinas con Canny y PolyDP}
+El primer bloque del preprocesamiento localiza el contorno de la hoja blanca sobre un fondo contrastante, asumiendo el protocolo de captura descrito en el marco de referencia.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  scale=0.8, transform shape,
+  node distance=0.2cm,
+  proc/.style={draw, rounded corners, align=center, minimum width=2.15cm, minimum height=0.38cm, font=\scriptsize},
+  dec/.style={draw, diamond, aspect=2.1, align=center, inner sep=0.5pt, font=\scriptsize},
+  arr/.style={-{Stealth[length=1.3mm]}, thick},
+  every node/.style={transform shape}
+]
+\node[proc] (in) {Imagen capturada};
+\node[proc, below=of in] (g) {Escala de grises};
+\node[proc, below=of g] (b) {Desenfoque gaussiano $5\times5$};
+\node[proc, below=of b] (o) {Binarizaci\'on Otsu};
+\node[proc, below=of o] (c) {Detecci\'on Canny};
+\node[proc, below=of c] (d) {Dilataci\'on $5\times5$};
+\node[proc, below=of d] (fc) {Contornos externos};
+\node[proc, below=of fc] (top) {Cinco mayores por \'area};
+\node[proc, below=of top] (cand) {Contorno candidato};
+\node[proc, below=of cand] (ap) {Aproximaci\'on PolyDP};
+\node[dec, below=of ap] (q) {4 v\'ertices?};
+\node[proc, below=of q] (ord) {Ordenar esquinas};
+\node[proc, below=of ord] (out) {Coordenadas de la hoja};
+
+\draw[arr] (in) -- (g);
+\draw[arr] (g) -- (b);
+\draw[arr] (b) -- (o);
+\draw[arr] (o) -- (c);
+\draw[arr] (c) -- (d);
+\draw[arr] (d) -- (fc);
+\draw[arr] (fc) -- (top);
+\draw[arr] (top) -- (cand);
+\draw[arr] (cand) -- (ap);
+\draw[arr] (ap) -- (q);
+\draw[arr] (q) -- node[right, font=\tiny] {S\'i} (ord);
+\draw[arr] (ord) -- (out);
+\draw[arr] (q.east) -- ++(1.0,0)
+      node[midway, above, font=\tiny] {No}
+      |- (cand.east);
+\end{tikzpicture}
+\caption{Flujo de detecci\'on de esquinas con Canny y PolyDP.\label{fig:canny_polydp}}
+\end{figure}
+
+\Cref{fig:canny_polydp} resume el procedimiento. La imagen de entrada se convierte a escala de grises y se suaviza con un filtro gaussiano ($5\times5$) para atenuar ruido. Una binarizaci\'on autom\'atica de Otsu separa fondo y hoja; sobre este mapa se aplica el detector de Canny (umbrales 50 y 150). Los bordes se dilatan con un elemento estructurante $5\times5$ para cerrar discontinuidades en el per\'imetro. El detalle interno del algoritmo de Canny se presenta en \Cref{fig:canny_inner}.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  scale=0.8, transform shape,
+  node distance=0.2cm,
+  proc/.style={draw, rounded corners, align=center, minimum width=2.15cm, minimum height=0.38cm, font=\scriptsize},
+  arr/.style={-{Stealth[length=1.3mm]}, thick},
+  every node/.style={transform shape}
+]
+\node[proc] (in) {Imagen de entrada};
+\node[proc, below=of in] (grad) {Gradientes (Sobel)};
+\node[proc, below=of grad] (mag) {Magnitud y direcci\'on};
+\node[proc, below=of mag] (nms) {Supresi\'on de no-m\'aximos};
+\node[proc, below=of nms] (th) {Umbral doble\\(50 / 150)};
+\node[proc, below=of th] (hys) {Seguimiento por hist\'eresis};
+\node[proc, below=of hys] (out) {Mapa de bordes};
+
+\draw[arr] (in) -- (grad);
+\draw[arr] (grad) -- (mag);
+\draw[arr] (mag) -- (nms);
+\draw[arr] (nms) -- (th);
+\draw[arr] (th) -- (hys);
+\draw[arr] (hys) -- (out);
+\end{tikzpicture}
+\caption{Etapas internas del detector de bordes Canny.\label{fig:canny_inner}}
+\end{figure}
+
+A continuaci\'on se extraen los contornos externos y se conservan los cinco de mayor \'area. Para cada candidato se calcula el per\'imetro y se aplica una aproximaci\'on poligonal con $\varepsilon = 0{,}02 \times$ per\'imetro. El primer pol\'igono de cuatro v\'ertices se interpreta como la hoja; sus esquinas se reordenan como arriba-izquierda, arriba-derecha, abajo-derecha y abajo-izquierda. Si ning\'un contorno produce cuatro v\'ertices, el proceso se detiene y la rectificaci\'on no contin\'ua. La l\'ogica de la aproximaci\'on PolyDP se detalla en \Cref{fig:polydp_inner}.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  scale=0.8, transform shape,
+  node distance=0.2cm,
+  proc/.style={draw, rounded corners, align=center, minimum width=2.15cm, minimum height=0.38cm, font=\scriptsize},
+  dec/.style={draw, diamond, aspect=2.1, align=center, inner sep=0.5pt, font=\scriptsize},
+  arr/.style={-{Stealth[length=1.3mm]}, thick},
+  every node/.style={transform shape}
+]
+\node[proc] (in) {Contorno candidato};
+\node[proc, below=of in] (eps) {Calcular $\varepsilon = 0{,}02\,P$};
+\node[proc, below=of eps] (seg) {Segmento entre extremos};
+\node[proc, below=of seg] (dist) {Punto de mayor distancia};
+\node[dec, below=of dist] (q) {$d > \varepsilon$?};
+\node[proc, below=of q] (simp) {Conservar extremos};
+\node[proc, below=of simp] (out) {Pol\'igono simplificado};
+
+\draw[arr] (in) -- (eps);
+\draw[arr] (eps) -- (seg);
+\draw[arr] (seg) -- (dist);
+\draw[arr] (dist) -- (q);
+\draw[arr] (q) -- node[right, font=\tiny] {No} (simp);
+\draw[arr] (simp) -- (out);
+\draw[arr] (q.east) -- ++(0.95,0)
+      node[midway, above, font=\tiny] {S\'i}
+      |- (seg.east);
+\end{tikzpicture}
+\caption{Etapas internas de la aproximaci\'on poligonal PolyDP.\label{fig:polydp_inner}}
+\end{figure}
+
+\FloatBarrier
+\subsubsection{Rectificaci\'on por transformaci\'on de perspectiva}
+El segundo bloque corrige la perspectiva de la captura a partir de las cuatro esquinas detectadas.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  scale=0.88, transform shape,
+  node distance=0.24cm,
+  proc/.style={draw, rounded corners, align=center, minimum width=2.2cm, minimum height=0.4cm, font=\scriptsize},
+  arr/.style={-{Stealth[length=1.4mm]}, thick},
+  every node/.style={transform shape}
+]
+\node[proc] (in) {Imagen original +\\esquinas ordenadas};
+\node[proc, below=of in] (m) {Medir lados del\\cuadril\'atero};
+\node[proc, below=of m] (r) {Dimensiones destino\\(proporci\'on A4)};
+\node[proc, below=of r] (h) {Calcular homograf\'ia};
+\node[proc, below=of h] (w) {Remapear imagen};
+\node[proc, below=of w] (out) {Hoja rectificada\\(vista cenital)};
+
+\draw[arr] (in) -- (m);
+\draw[arr] (m) -- (r);
+\draw[arr] (r) -- (h);
+\draw[arr] (h) -- (w);
+\draw[arr] (w) -- (out);
+\end{tikzpicture}
+\caption{Flujo de rectificaci\'on geom\'etrica por transformaci\'on de perspectiva.\label{fig:perspective}}
+\end{figure}
+
+\Cref{fig:perspective} describe este bloque. Primero se miden las longitudes de los cuatro lados del cuadril\'atero detectado. Se fija la relaci\'on de aspecto de una hoja A4 ($297/210 \approx 1{,}414$): el ancho de salida corresponde al mayor lado horizontal estimado y el alto se deriva de esa proporci\'on. Los v\'ertices de destino definen un rect\'angulo ortogonal y se calcula la matriz de homograf\'ia que remapea la imagen original, produciendo una vista cenital de la hoja. Para el procesamiento por lotes del dataset tambi\'en se normalizaron las p\'aginas a un tama\~no fijo (A4 a 300\,dpi: $2480\times3508$ p\'ixeles).
+
+En conjunto, ambos bloques conforman el pipeline de preprocesamiento: (i)~normalizaci\'on del formato de imagen, (ii)~detecci\'on de esquinas, (iii)~transformaci\'on de perspectiva individual o por lotes, y (iv)~almacenamiento de las p\'aginas rectificadas. Durante el desarrollo se validaron visualmente los pasos intermedios (bordes, contorno y resultado final) y distintas resoluciones de salida.
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}{0.48\columnwidth}
+\centering
+\subfig{figures/fig_hoja_0577_raw.jpg}
+\caption{Captura original (sin rectificar).\label{fig:hoja_raw}}
+\end{subfigure}\hfill
+\begin{subfigure}{0.48\columnwidth}
+\centering
+\subfig{figures/fig_hoja_0577.jpg}
+\caption{Hoja rectificada.\label{fig:hoja_rect}}
+\end{subfigure}
+\caption{Ejemplo del conjunto de validaci\'on: captura original y hoja rectificada. La partici\'on de validaci\'on incluye 2\,071 puntos en relieve y 2\,216 huecos de celda etiquetados manualmente.\label{fig:hoja}}
+\end{figure}
+
+\subsection{Construcci\'on del conjunto de datos}
+Aunque se identific\'o el dataset de Roboflow~\cite{hurtado2024}, el entrenamiento supervisado utiliz\'o anotaciones propias realizadas con la herramienta AnyLabeling. Cada etiqueta marca un punto individual como relieve o como posici\'on vac\'ia de celda; en total se anotaron 8\,843 instancias (4\,387 puntos en relieve y 4\,456 huecos).
+
+\begin{table}[H]
+\caption{Estad\'isticas del conjunto de datos anotado manualmente\label{tab:dataset}}
+\centering
+\tablefont
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}Y r@{}}
+\toprule
+\textbf{Elemento} & \textbf{Cantidad} \\
+\midrule
+Anotaciones de puntos en relieve & 4\,387 \\
+Anotaciones de huecos de celda & 4\,456 \\
+Total de anotaciones manuales & 8\,843 \\
+Puntos en relieve (entren. / valid. / prueba) & 2\,008 / 2\,071 / 308 \\
+Huecos de celda (entren. / valid. / prueba) & 263 / 2\,216 / 1\,977 \\
+Mosaicos multiescala (z0/z1/z2) & 1\,012 \\
+Mosaicos con etiquetas manuales & 539 \\
+P\'aginas rectificadas totales & 233 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\Cref{tab:dataset} resume las estad\'isticas del conjunto construido.
+
+Las anotaciones se asignaron por partici\'on sin mezclar entre conjuntos: entrenamiento (2\,008 puntos en relieve y 263 huecos), validaci\'on (2\,071 puntos y 2\,216 huecos) y prueba (308 puntos y 1\,977 huecos). En el nivel z0 esto corresponde a 240, 240 y 288 mosaicos, respectivamente. Esta estrategia evita fuga de informaci\'on entre divisiones y constituye la base del protocolo de evaluaci\'on sin sesgo.
+
+No se aplic\'o aumento de datos (\textit{data augmentation}) de forma intencional: transformaciones geom\'etricas o de apariencia podr\'ian alterar la disposici\'on relativa de puntos y huecos en la p\'agina, confundiendo al modelo sobre qu\'e constituye un punto en relieve y qu\'e corresponde a una posici\'on vac\'ia de celda.
+
+\subsection{Detector de puntos y huecos (U-Net multiescala)}
+El n\'ucleo del reconocimiento es una U-Net compacta con codificador--decodificador de tres niveles, 32 canales base y entrada en escala de grises. El desarrollo comenz\'o con una salida binaria (fondo y punto en relieve) y evolucion\'o hacia una salida multiclase de tres etiquetas: fondo, punto en relieve y hueco de celda. La arquitectura se entrena por separado en tres niveles de zoom:
+
+\begin{itemize}
+\item \textbf{z0:} recorte $256\times256$, mosaico $256\times256$, stride 192.
+\item \textbf{z1:} recorte $512\times512$, redimensionado a $256\times256$, stride 384.
+\item \textbf{z2:} recorte $1024\times1024$, redimensionado a $256\times256$, stride 768.
+\end{itemize}
+
+El entrenamiento utiliz\'o PyTorch con 50 \'epocas, tama\~no de lote 16, optimizador AdamW, tasa de aprendizaje $10^{-3}$ y funci\'on de p\'erdida de entrop\'ia cruzada ponderada para compensar el desbalance de clases. La inferencia fusiona predicciones por votaci\'on entre niveles de zoom.
+
+\begin{table}[H]
+\caption{Etapas del pipeline de detecci\'on de puntos\label{tab:pipeline}}
+\centering
+\tablefont
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\columnwidth}{@{}c Y@{}}
+\toprule
+\textbf{Etapa} & \textbf{Descripci\'on} \\
+\midrule
+1 & Generaci\'on de mosaicos multiescala (z0, z1, z2) \\
+2 & Partici\'on en entrenamiento, validaci\'on y prueba (puntos y huecos) \\
+3 & Conversi\'on de anotaciones a m\'ascaras de segmentaci\'on \\
+4 & Entrenamiento de la U-Net por nivel de zoom \\
+5--7 & Inferencia, fusi\'on de predicciones y exportaci\'on del modelo \\
+8 & Inferencia multiescala con votaci\'on e interfaz de visualizaci\'on \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\Cref{tab:pipeline} describe las etapas del m\'odulo de detecci\'on de puntos.
+
+La arquitectura neuronal implementa un codificador con tres bloques de convoluci\'on doble y \textit{pooling} $2\times2$, un \textit{bottleneck} de 256 canales y un decodificador con convoluciones transpuestas y conexiones residuales tipo U-Net. La salida es un mapa de logits de tama\~no $H\times W\times C$ ($C=2$ en el modelo binario o $C=3$ en el multiclase) que se transforma en probabilidades mediante \textit{softmax}. La p\'erdida de entrenamiento para cada p\'ixel $p$ y clase $c$ se define como entrop\'ia cruzada ponderada:
+\begin{equation}
+\mathcal{L} = -\sum_{p}\sum_{c} w_c \cdot y_{p,c}\,\log(\hat{y}_{p,c})
+\end{equation}
+donde $y_{p,c}$ es la etiqueta verdadera, $\hat{y}_{p,c}$ la probabilidad estimada y $w_c$ el peso de clase.
+
+Se entrenaron dos versiones del detector. La \textbf{primera} abord\'o la tarea como segmentaci\'on binaria (fondo y punto en relieve), con pesos de clase $[1.0, 3.0]$, y sirvi\'o como l\'inea base para validar el pipeline multiescala. La \textbf{segunda} extendi\'o la salida a tres clases (fondo, punto en relieve y hueco de celda), con pesos $[1.0, 3.0, 3.0]$, y se adopt\'o como modelo de referencia por habilitar la transcripci\'on geom\'etrica completa. En ambos casos las m\'etricas de validaci\'on se calcularon sobre el conjunto de validaci\'on (2\,071 puntos en relieve y 2\,216 huecos de celda).
+
+\Cref{fig:anotacion} muestra un mosaico con su m\'ascara de segmentaci\'on.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.55\columnwidth]{figures/fig_mascara_ejemplo.png}
+\caption{Ejemplo de m\'ascara de segmentaci\'on generada a partir de anotaciones AnyLabeling. Los puntos elevados y huecos se representan como regiones discretas sobre el mosaico.\label{fig:anotacion}}
+\end{figure}
+
+\subsection{Aplicaci\'on web de captura}
+Se desarroll\'o un servicio Dockerizado con frontend React/Vite y backend FastAPI, siguiendo la arquitectura cliente--servidor prevista para el entregable E4. La aplicaci\'on permite capturar fotograf\'ias desde la c\'amara del dispositivo y enviarlas al servidor. El sistema devuelve las dimensiones de la imagen y la almacena de forma persistente.
+
+El despliegue utiliza contenedores Docker, exponiendo el frontend mediante Nginx y el backend con documentaci\'on de API. Para pruebas desde tel\'efono m\'ovil en red local se habilit\'o el acceso por direcci\'on IP y, opcionalmente, t\'unel HTTPS. Esta infraestructura habilita la captura m\'ovil prevista en la metodolog\'ia y constituye el punto de entrada para la integraci\'on del flujo completo de detecci\'on, transcripci\'on y s\'intesis de voz.
+
+\section{Transcriptor Geom\'etrico y Salida de Voz}
+\subsection{Estado del transcriptor}
+Se dise\~n\'o e implement\'o un transcriptor geom\'etrico que convierte coordenadas de puntos en texto Braille espa\~nol. En pruebas exploratorias sobre predicciones del detector, el ruido residual de la segmentaci\'on (falsos positivos, omisiones y duplicados) limita la fidelidad del texto reconstruido. Cabe se\~nalar que este ruido no estar\'ia presente, o ser\'ia mucho menor, en fotograf\'ias correspondientes al \textbf{caso~a} ya descrito en la \Cref{fig:casos_braille}---puntos solo en un lado de la hoja y soporte completamente blanco---, escenario en el que el detector y el transcriptor operan con mayor consistencia. En el \textbf{caso~b}, en cambio, ya se esperaba este ruido por la naturaleza del escenario: la presencia de puntos en ambos lados de la hoja obliga al modelo a distinguir entre un relieve y un hueco en el papel, lo que incrementa la ambig\"uedad de las detecciones y su impacto en la reconstrucci\'on geom\'etrica. Aun as\'i, el algoritmo qued\'o documentado y operativo como base para iteraciones futuras una vez mejore la calidad de la segmentaci\'on de puntos.
+
+\subsection{Algoritmo propuesto de transcripci\'on}
+El transcriptor recibe las coordenadas de puntos en relieve y huecos de celda generadas por el detector y ejecuta las etapas resumidas en \Cref{fig:transcripcion_flujo}:
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  scale=0.82, transform shape,
+  node distance=0.2cm,
+  proc/.style={draw, rounded corners, align=center, minimum width=2.4cm, minimum height=0.44cm, font=\scriptsize, inner sep=1.5pt},
+  arr/.style={-{Stealth[length=1.3mm]}, thick},
+  every node/.style={transform shape}
+]
+\node[proc] (in) {Coordenadas del detector\\(relieves y huecos)};
+\node[proc, below=of in] (s1) {1. Filtrado de detecciones\\(IQR, duplicados, FP aislados)};
+\node[proc, below=of s1] (s2) {2. Bordes de p\'agina\\(percentiles, RANSAC, esquinas)};
+\node[proc, below=of s2] (s3) {3. Rejilla Braille\\(DBSCAN, malla, asignaci\'on)};
+\node[proc, below=of s3] (s4) {4. Celdas y caracteres\\(patr\'on 6 puntos, diccionario ES)};
+\node[proc, below=of s4] (s5) {5. Exportaci\'on de texto\\(UTF-8)};
+\draw[arr] (in) -- (s1);
+\draw[arr] (s1) -- (s2);
+\draw[arr] (s2) -- (s3);
+\draw[arr] (s3) -- (s4);
+\draw[arr] (s4) -- (s5);
+\end{tikzpicture}
+\caption{Flujo del algoritmo propuesto de transcripci\'on geom\'etrica de Braille a texto en espa\~nol.\label{fig:transcripcion_flujo}}
+\end{figure}
+
+\textbf{1. Filtrado de detecciones.} Se descartan detecciones at\'ipicas por \'area (rango intercuart\'il) y se eliminan duplicados cercanos. Los puntos en relieve aislados, sin vecinos en un radio proporcional al paso de la rejilla, se consideran falsos positivos y se excluyen.
+
+\textbf{2. Estimaci\'on de bordes de p\'agina.} Se seleccionan puntos exteriores por percentiles de posici\'on y se ajustan las cuatro fronteras (izquierda, derecha, superior e inferior) mediante RANSAC sobre regresiones constantes, obteniendo las esquinas de la regi\'on \'util de lectura (\Cref{fig:esquinas}).
+
+\begin{figure}[H]
+\centering
+\colfig{figures/fig_corners.png}
+\caption{Detecci\'on de bordes y esquinas de la p\'agina a partir de puntos detectados, etapa previa al ajuste de rejilla Braille.\label{fig:esquinas}}
+\end{figure}
+
+\textbf{3. Estimaci\'on de rejilla.} A partir de las coordenadas filtradas se estima el paso entre puntos adyacentes y se construyen ejes de filas y columnas mediante agrupaci\'on DBSCAN y expansi\'on regular de la malla. Cada detecci\'on se asigna a una celda Braille de seis posiciones seg\'un su proximidad a los centros de la rejilla.
+
+\textbf{4. Reconstrucci\'on de celdas y caracteres.} Por cada celda se combinan los puntos en relieve y las posiciones vac\'ias detectadas para formar el patr\'on de seis puntos. Ese patr\'on se compara con un diccionario del Braille espa\~nol grado~1 (letras, vocales acentuadas, signos de puntuaci\'on y espacio) y se reconstruye el texto fila a fila.
+
+\textbf{5. Exportaci\'on de texto.} El resultado se almacena en un archivo de texto plano en codificaci\'on UTF-8, listo para alimentar la etapa de s\'intesis de voz.
+
+\subsection{M\'odulo de s\'intesis de voz (TTS)}
+Se implement\'o un m\'odulo de s\'intesis de voz, alineado con el flujo imagen--texto--voz reportado en la literatura~\cite{revelli2022}. El m\'odulo utiliza la biblioteca \textit{edge-tts}, que accede a voces neurales de Microsoft Edge en espa\~nol, y genera archivos de audio en formato MP3.
+
+El m\'odulo acepta texto plano en UTF-8 y expone una interfaz de l\'inea de comandos con selecci\'on de voz y ruta de salida. En pruebas iniciales se verific\'o correctamente la conversi\'on texto $\rightarrow$ voz en espa\~nol. La cadena prevista del flujo completo es: salida textual del transcriptor $\rightarrow$ s\'intesis TTS $\rightarrow$ audio.
+
+En pruebas exploratorias sobre predicciones del detector se procesaron listas de m\'as de 2\,600 coordenadas del conjunto de validaci\'on, evidenciando que la etapa geom\'etrica es viable cuando las detecciones son suficientemente consistentes, pero sensible al ruido residual de la segmentaci\'on neuronal.
+
+\section{Resultados Experimentales}
+
+\subsection{Entrenamiento de los modelos}
+Ambos modelos compartieron la misma configuraci\'on base: 50 \'epocas, lote de 16, optimizador AdamW y tasa de aprendizaje $10^{-3}$. \Cref{tab:metricas} resume las mejores p\'erdidas de validaci\'on por nivel de zoom en el conjunto de validaci\'on (2\,071 puntos y 2\,216 huecos).
+
+\begin{table}[H]
+\caption{P\'erdidas de validaci\'on por modelo y nivel de zoom (conjunto de validaci\'on)\label{tab:metricas}}
+\zentab{
+\toprule
+\textbf{Modelo} & \textbf{z0} & \textbf{z1} & \textbf{z2} \\
+\midrule
+Inicial (solo punto en relieve) & 0{,}020 & 0{,}031 & 0{,}085 \\
+Multiclase (punto + hueco) & 0{,}045 & 0{,}072 & 0{,}214 \\
+\bottomrule
+}
+\end{table}
+
+El modelo inicial alcanz\'o menores p\'erdidas al tratar una tarea m\'as simple (dos clases). El modelo multiclase present\'o p\'erdidas superiores, coherente con la mayor complejidad de distinguir simult\'aneamente puntos en relieve y huecos de celda, pero habilita el flujo completo hacia la transcripci\'on geom\'etrica.
+
+\subsection{Protocolo de evaluaci\'on en test}
+Para cuantificar el desempe\~no se evaluaron ambos modelos sobre el conjunto de prueba (308 puntos en relieve y 1\,977 huecos de celda), sin solapamiento con entrenamiento (2\,008 puntos y 263 huecos) ni validaci\'on (2\,071 puntos y 2\,216 huecos). La prueba abarc\'o 288 mosaicos, de los cuales 185 contaban con anotaciones de referencia (75\,051 p\'xeles etiquetados en la regi\'on evaluada). Se probaron siete combinaciones de zoom (z0, z1, z2 y sus uniones) y se reportaron: \textbf{exactitud} por p\'ixel, \textbf{precisi\'on}, \textbf{recall} y \textbf{F1} macro sobre las clases de primer plano, adem\'as de m\'etricas por clase y matrices de confusi\'on. Las cifras principales corresponden a la regi\'on anotada, donde existe verdad de terreno confiable.
+
+\subsection{Modelo inicial: detecci\'on de puntos en relieve}
+\Cref{tab:eval_init_zoom,tab:eval_init_class,fig:eval_comparison_init,fig:eval_heatmap_init,fig:eval_class_init,fig:eval_confusion_init} resumen los resultados del modelo binario con el mismo protocolo aplicado al multiclase. La mejor combinaci\'on fue \textbf{z0+z1}, con F1 macro de 0{,}652, exactitud de 0{,}927 y precisi\'on de 0{,}887 sobre puntos en relieve. El nivel z0 aislado alcanz\'o mayor \textit{recall} (0{,}769) pero menor precisi\'on (0{,}495). Los niveles z1, z2 y sus combinaciones sin z0 no generaron predicciones \'utiles de primer plano en la regi\'on anotada.
+
+\begin{table}[H]
+\caption{Modelo inicial: m\'etricas por zoom (regi\'on anotada)\label{tab:eval_init_zoom}}
+\zentab{
+\toprule
+\textbf{Zoom} & \textbf{Acc.} & \textbf{Prec.} & \textbf{Rec.} & \textbf{F1} \\
+\midrule
+z0 & 0{,}865 & 0{,}495 & 0{,}769 & 0{,}602 \\
+z1 & 0{,}867 & -- & -- & -- \\
+z2 & 0{,}867 & -- & -- & -- \\
+z0+z1 & 0{,}927 & 0{,}887 & 0{,}515 & 0{,}652 \\
+z0+z2 & 0{,}905 & 0{,}802 & 0{,}376 & 0{,}512 \\
+z1+z2 & 0{,}867 & -- & -- & -- \\
+z0+z1+z2 & 0{,}867 & -- & -- & -- \\
+\bottomrule
+}
+\end{table}
+
+\begin{table}[H]
+\caption{Modelo inicial: m\'etricas por clase (z0+z1, regi\'on anotada)\label{tab:eval_init_class}}
+\classzentab{
+\toprule
+\textbf{Clase} & \textbf{Prec.} & \textbf{Recall} & \textbf{F1} \\
+\midrule
+Punto en relieve & 0{,}887 & 0{,}515 & 0{,}652 \\
+\bottomrule
+}
+\end{table}
+
+\begin{figure}[H]
+\evalfig{figures/fig_eval_comparison_init.png}
+\caption{Modelo inicial: m\'etricas por combinaci\'on de zoom (regi\'on anotada).\label{fig:eval_comparison_init}}
+\end{figure}
+
+\begin{figure}[H]
+\evalfig{figures/fig_eval_heatmap_init.png}
+\caption{Modelo inicial: mapa de calor de m\'etricas por combinaci\'on de zoom.\label{fig:eval_heatmap_init}}
+\end{figure}
+
+\begin{figure}[H]
+\evalfig{figures/fig_eval_class_init.png}
+\caption{Modelo inicial: precisi\'on, recall y F1 por clase (z0+z1, regi\'on anotada).\label{fig:eval_class_init}}
+\end{figure}
+
+\begin{figure}[H]
+\evalfig{figures/fig_eval_confusion_init.png}
+\caption{Modelo inicial: matriz de confusi\'on en el conjunto de prueba (z0+z1).\label{fig:eval_confusion_init}}
+\end{figure}
+
+\subsection{Modelo multiclase: puntos y huecos de celda}
+\Cref{tab:eval_multi_zoom,tab:eval_multi_class,fig:eval_comparison,fig:eval_heatmap,fig:eval_class_chart,fig:eval_confusion} presentan los resultados del modelo de referencia con la misma estructura de tablas y gr\'aficas. La mejor combinaci\'on fue \textbf{z0}, con F1 macro de 0{,}652, exactitud de 0{,}575, precisi\'on de 0{,}748 y \textit{recall} de 0{,}645. Las combinaciones z0+z2 y z0+z1 tambi\'en detectaron estructuras, aunque con menor exactitud global.
+
+\begin{table}[H]
+\caption{Modelo multiclase: m\'etricas por zoom (regi\'on anotada)\label{tab:eval_multi_zoom}}
+\zentab{
+\toprule
+\textbf{Zoom} & \textbf{Acc.} & \textbf{Prec.} & \textbf{Rec.} & \textbf{F1} \\
+\midrule
+z0 & 0{,}575 & 0{,}748 & 0{,}645 & 0{,}652 \\
+z1 & -- & -- & -- & -- \\
+z2 & -- & -- & -- & -- \\
+z0+z1 & 0{,}159 & 0{,}946 & 0{,}280 & 0{,}400 \\
+z0+z2 & 0{,}336 & 0{,}861 & 0{,}399 & 0{,}529 \\
+z1+z2 & -- & -- & -- & -- \\
+z0+z1+z2 & -- & -- & -- & -- \\
+\bottomrule
+}
+\end{table}
+
+\begin{table}[H]
+\caption{Modelo multiclase: m\'etricas por clase (z0, regi\'on anotada)\label{tab:eval_multi_class}}
+\classzentab{
+\toprule
+\textbf{Clase} & \textbf{Prec.} & \textbf{Recall} & \textbf{F1} \\
+\midrule
+Punto en relieve & 0{,}496 & 0{,}741 & 0{,}594 \\
+Hueco de celda & 0{,}999 & 0{,}549 & 0{,}709 \\
+\bottomrule
+}
+\end{table}
+
+\Cref{tab:eval_multi_class} detalla el desempe\~no por clase en z0. Los puntos en relieve presentaron mayor \textit{recall} (0{,}741) que precisi\'on (0{,}496), indicando detecciones adicionales no anotadas o imprecisas. Los huecos de celda mostraron alta precisi\'on (0{,}999) pero \textit{recall} moderado (0{,}549), lo que refleja conservadurismo al predecir posiciones vac\'ias.
+
+\begin{figure}[H]
+\evalfig{figures/fig_eval_comparison.png}
+\caption{Modelo multiclase: m\'etricas por combinaci\'on de zoom (regi\'on anotada).\label{fig:eval_comparison}}
+\end{figure}
+
+\begin{figure}[H]
+\evalfig{figures/fig_eval_heatmap.png}
+\caption{Modelo multiclase: mapa de calor de m\'etricas por combinaci\'on de zoom.\label{fig:eval_heatmap}}
+\end{figure}
+
+\begin{figure}[H]
+\evalfig{figures/fig_eval_class.png}
+\caption{Modelo multiclase: precisi\'on, recall y F1 por clase (z0, regi\'on anotada).\label{fig:eval_class_chart}}
+\end{figure}
+
+\begin{figure}[H]
+\evalfig{figures/fig_eval_confusion.png}
+\caption{Modelo multiclase: matriz de confusi\'on en el conjunto de prueba (z0).\label{fig:eval_confusion}}
+\end{figure}
+
+\subsection{Comparaci\'on entre modelos}
+\Cref{fig:eval_models_f1_zoom,fig:eval_models_best} contrastan el desempe\~no del modelo inicial y del multiclase. Ambos alcanzan un F1 macro de 0{,}65 en su mejor combinaci\'on (z0+z1 e z0, respectivamente), pero con perfiles distintos: el modelo inicial privilegia exactitud y precisi\'on sobre puntos en relieve, mientras que el multiclase equilibra la detecci\'on de puntos y huecos a costa de menor exactitud global. \Cref{fig:inferencia} muestra un detalle visual de la predicci\'on multiclase.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.55\columnwidth]{figures/fig_eval_pred_color_crop.png}
+\caption{Detalle de la predicci\'on del modelo multiclase en el conjunto de prueba (nivel z0, F1 macro = 0{,}65). Los puntos en relieve y los huecos de celda se distinguen por color.\label{fig:inferencia}}
+\end{figure}
+
+\begin{figure}[H]
+\evalfig{figures/fig_eval_models_f1_zoom.png}
+\caption{Comparaci\'on de F1 macro por combinaci\'on de zoom entre el modelo inicial y el modelo multiclase (regi\'on anotada).\label{fig:eval_models_f1_zoom}}
+\end{figure}
+
+\begin{figure}[H]
+\evalfig{figures/fig_eval_models_best.png}
+\caption{Comparaci\'on de m\'etricas en la mejor combinaci\'on de cada modelo: inicial (z0+z1) y multiclase (z0), en la regi\'on anotada.\label{fig:eval_models_best}}
+\end{figure}
+
+En conjunto, las pruebas confirman que ambos modelos aprenden a localizar estructuras Braille sobre anotaciones del conjunto de prueba (308 puntos en relieve y 1\,977 huecos) no presentes en entrenamiento. El modelo inicial valid\'o la viabilidad del enfoque multiescala para puntos en relieve; el modelo multiclase extendi\'o esa capacidad al escenario de transcripci\'on completa.
+
+\subsection{Resultados cualitativos}
+Las visualizaciones de inferencia muestran que el modelo identifica estructuras de puntos en regiones con buen contraste. En el conjunto de prueba se recuperaron m\'as de 1\,000 coordenadas de puntos utilizables por el transcriptor, evidenciando la viabilidad del enfoque geom\'etrico de reconstrucci\'on de celdas.
+
+\subsection{Experimentos iniciales}
+Los experimentos iniciales documentan la exploraci\'on de t\'ecnicas previas al enfoque neuronal definitivo. Estos experimentos orientaron la selecci\'on del procesador cl\'asico Canny--PolyDP y la estrategia de anotaci\'on por puntos en lugar de celdas completas, reduciendo la carga de etiquetado manual.
+
+\subsection{Reproducibilidad}
+Para reproducir el entrenamiento del modelo de referencia se requiere: (i)~instalar las dependencias del entorno de aprendizaje profundo, (ii)~ejecutar secuencialmente las etapas de generaci\'on de mosaicos, partici\'on de datos, conversi\'on de anotaciones y entrenamiento, (iii)~utilizar GPU CUDA cuando est\'e disponible, y (iv)~aplicar el modelo entrenado sobre nuevas im\'agenes. El transcriptor se ejecuta posteriormente con las coordenadas de puntos generadas y produce un archivo de texto plano en UTF-8. La s\'intesis de voz se invoca desde su m\'odulo dedicado, tras instalar la biblioteca \textit{edge-tts}, alimentando la salida textual del transcriptor. Se incluyeron pruebas automatizadas para validar la inferencia en un entorno controlado.
+
+\subsection{Comparaci\'on con el estado del arte}
+Los trabajos revisados en la propuesta reportan precisiones superiores al 96\,\% en tareas de clasificaci\'on de caracteres o palabras en condiciones controladas~\cite{alsalman2021,revelli2022}. Sin embargo, dichos resultados suelen corresponder al \textbf{caso~a} descrito en la \Cref{fig:casos_braille}: hojas con puntos solo en un lado y sin impresi\'on en tinta que interfiera con la detecci\'on. El escenario trabajado en este proyecto---el \textbf{caso~b}, con puntos en ambos lados de la hoja---es m\'as cercano a la realidad que los casos predominantes en el estado del arte. En el material Braille recuperado de la Biblioteca Virgilio Barco se observ\'o que, en la mayor\'ia de los ejemplares, los puntos est\'an presentes en ambos lados del papel, configuraci\'on que exige distinguir relieves de huecos y que no ha sido abordada de forma sistem\'atica en la literatura revisada.
+
+El presente prototipo adopta, adem\'as, un enfoque distinto: primero detecta puntos f\'isicos y luego reconstruye caracteres por geometr\'ia. Esta descomposici\'on facilita la interpretaci\'on de errores y reduce la necesidad de millares de etiquetas a nivel de car\'acter, pero exige etapas adicionales (rectificaci\'on, rejilla y mapeo) que acumulan error. La evaluaci\'on de segmentaci\'on (F1 macro $\approx 0{,}65$ en ambos modelos) y la evidencia cualitativa demuestran el potencial del enfoque por etapas, orientado a escenarios de captura con tel\'efono m\'ovil y alfabeto Braille espa\~nol.
+
+\section{Consideraciones \'Eticas y de Accesibilidad}
+El dise\~no del sistema parti\'o del principio de inclusi\'on digital: facilitar la lectura de documentos Braille por personas videntes sin sustituir el aprendizaje del sistema Braille por personas con discapacidad visual. Por ello, la salida por voz se concibi\'o como complemento de accesibilidad y no como reemplazo del texto visual.
+
+Durante la captura de im\'agenes se utilizaron hojas de pr\'actica sin informaci\'on personal identificable. Se recomienda que futuras versiones del sistema se co-dise\~nen con usuarios finales y organizaciones del sector, siguiendo lineamientos de accesibilidad digital reconocidos internacionalmente.
+
+\section{Conclusiones y Trabajo Futuro}
+\subsection{Conclusiones}
+Este trabajo avanz\'o en la construcci\'on de un prototipo modular para transcribir Braille f\'isico en espa\~nol a partir de im\'agenes. Los principales aportes son: (i)~un pipeline reproducible de captura y rectificaci\'on de 233 hojas, (ii)~8\,843 anotaciones manuales (4\,387 puntos en relieve y 4\,456 huecos de celda) y dos modelos U-Net multiescala (detecci\'on binaria y segmentaci\'on multiclase), (iii)~un transcriptor geom\'etrico con mapeo al Braille espa\~nol, (iv)~un m\'odulo TTS en espa\~nol basado en \textit{edge-tts}, (v)~una base tecnol\'ogica de captura m\'ovil, y (vi)~pruebas de evaluaci\'on con exactitud, precisi\'on, recall y F1 sobre el conjunto de prueba.
+
+En el preprocesamiento geom\'etrico, la elecci\'on del enfoque cl\'asico Canny--PolyDP prioriz\'o la \textbf{velocidad de ejecuci\'on} y la \textbf{livianez} del algoritmo, aspectos clave para un despliegue en dispositivos m\'oviles sin dependencias pesadas ni tiempos de inferencia prolongados. No obstante, se evalu\'o SAM2 como alternativa sem\'antica y puede considerarse su uso en escenarios donde la diferenciaci\'on entre la hoja y el fondo resulte dif\'icil para el m\'etodo tradicional, por ejemplo cuando el color del soporte y del fondo son similares, o cuando el fondo presenta dise\~nos o texturas que confunden la detecci\'on de bordes basada en umbral y contornos.
+
+Desde la perspectiva de los escenarios identificados en la \Cref{fig:casos_braille}, el proyecto obtiene buenos resultados cuando las capturas corresponden al \textbf{caso~a}: puntos en un solo lado de la hoja y soporte blanco sin impresi\'on en tinta. Se intent\'o extender el enfoque hacia los casos~b y~c, priorizando la soluci\'on del \textbf{caso~b}---puntos en ambos lados---por ser el m\'as frecuente en el material f\'isico consultado y el m\'as cercano a un escenario de uso real. El \textbf{caso~c}, que combina puntos en ambos lados con impresi\'on en tinta y hojas no completamente blancas, qued\'o fuera del alcance de este trabajo. En conjunto, el caso~b representa el escenario realista que la literatura revisada no ha cubierto de forma sistem\'atica: la mayor\'ia de trabajos del estado del arte asumen condiciones equivalentes al caso~a, mientras que el material de la Biblioteca Virgilio Barco evidencia que el caso~b es el habitual en la pr\'actica.
+
+\subsection{Trabajo futuro}
+Las siguientes l\'ineas se proponen para completar la visi\'on original del proyecto:
+\begin{enumerate}
+\item Ampliar el dataset anotado y combinar datos propios con~\cite{hurtado2024}.
+\item Ampliar la evaluaci\'on de segmentaci\'on (precisi\'on, recall, F1) con m\'as puntos y huecos anotados y calcular m\'etricas de transcripci\'on (CER).
+\item Realizar evaluaci\'on con usuarios con discapacidad visual y personas videntes.
+\item Explorar arquitecturas de detecci\'on de objetos (YOLO, Faster R-CNN) para localizar celdas directamente.
+\end{enumerate}
+
+\begin{table}[H]
+\caption{Priorizaci\'on de trabajo futuro\label{tab:futuro}}
+\centering
+\tablefont
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}Y c c@{}}
+\toprule
+\textbf{Actividad} & \textbf{Impacto} & \textbf{Esfuerzo} \\
+\midrule
+Ampliar dataset anotado & Alto & Alto \\
+Evaluaci\'on ampliada F1/CER & Alto & Medio \\
+Estudio con usuarios & Alto & Alto \\
+Detecci\'on de celdas (YOLO) & Medio & Alto \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\Cref{tab:futuro} propone una priorizaci\'on tentativa de estas actividades en funci\'on del impacto esperado y el esfuerzo estimado.
+
+Desde la perspectiva de accesibilidad, la prioridad m\'as urgente es mejorar la calidad de la segmentaci\'on y de la transcripci\'on geom\'etrica, de modo que el texto reconstruido sea confiable en condiciones reales. Paralelamente, la ampliaci\'on del dataset es condici\'on necesaria para que las m\'etricas de evaluaci\'on sean representativas de escenarios cotidianos.
+
+\subsection{Lecciones aprendidas}
+El desarrollo de este prototipo permiti\'o identificar varias lecciones aplicables a proyectos similares de accesibilidad con aprendizaje profundo:
+\begin{itemize}
+\item \textbf{Descomponer el problema} en etapas (geometr\'ia, puntos, caracteres) reduce la complejidad de cada modelo, pero exige validar cada interfaz entre m\'odulos.
+\item \textbf{Priorizar datos reales} desde el inicio evita sorpresas al desplegar, aunque aumenta el costo de anotaci\'on.
+\item \textbf{Definir m\'etricas temprano} (precisi\'on, recall, F1, CER, latencia) facilita comparar iteraciones del modelo y justificar decisiones de dise\~no.
+\item \textbf{Integrar incrementalmente} (por ejemplo, conectar primero rectificaci\'on + detecci\'on antes de a\~nadir TTS) permite construir un MVP utilizable de forma progresiva.
+\item \textbf{Combinar datasets} p\'ublicos y propios desde la fase de entrenamiento inicial ampl\'ia la cobertura de escenarios de captura.
+\end{itemize}
+
+\FloatBarrier
+
+\renewcommand{\refname}{Referencias}
+\begin{thebibliography}{10}
+
+\bibitem{dane2018}
+Departamento Administrativo Nacional de Estad\'istica (DANE), \textit{Censo Nacional de Poblaci\'on y Vivienda 2018}. Bogot\'a, Colombia, 2018.
+
+\bibitem{gomez2020propuesta}
+J. C. G\'omez Cano y F. C. Calder\'on Bocanegra, ``Sistema de traducci\'on autom\'atica de Braille a texto en espa\~nol mediante redes neuronales y procesamiento de imagen: Propuesta de trabajo de grado,'' Pontificia Universidad Javeriana, Bogot\'a, Colombia, 2020.
+
+\bibitem{alsalman2021}
+A. AlSalman, A. Gumaei, A. AlSalman, y S. Al-Hadhrami, ``A Deep Learning-Based Recognition Approach for the Conversion of Multilingual Braille Images,'' \textit{Computers, Materials \& Continua}, vol. 67, no. 3, pp. 3847--3864, 2021.
+
+\bibitem{baumgartner2020}
+C. Baumg\"artner, T. Schwarz, y R. Stiefelhagen, ``Image-Based Recognition of Braille Using Neural Networks on Mobile Devices,'' en \textit{Computers Helping People with Special Needs}, Springer, 2020, pp. 346--353.
+
+\bibitem{revelli2022}
+V. P. Revelli, G. Sharma, y S. K. Devi, ``Automate Extraction of Braille Text to Speech from an Image,'' \textit{Advances in Engineering Software}, vol. 172, p. 103180, 2022.
+
+\bibitem{choudhury2018}
+A. A. Choudhury \textit{et al.}, ``An Efficient Way to Represent Braille Using YOLO Algorithm,'' en \textit{Proc. ICIEV/icIVPR}, Kitakyushu, Jap\'on, 2018, pp. 379--383.
+
+\bibitem{moise2017}
+A. Moise, G. Bucur, y C. Popescu, ``Automatic System for Text to Braille Conversion,'' en \textit{Proc. ECAI}, Targoviste, Rumania, 2017, pp. 1--6.
+
+\bibitem{hurtado2024}
+E. Hurtado, ``Braille-Iberoamericano Dataset,'' Roboflow Universe, 2024. [En l\'inea]. Disponible: \url{https://universe.roboflow.com/edwin-hurtado/braille-iberoamericano-dataset}
+
+\end{thebibliography}
+
+\end{document}
