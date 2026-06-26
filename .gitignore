@@ -2,14 +2,13 @@
 sam2/
 checkpoints/
 2. Dots Detector/database/imgs_heic/
-2. Dots Detector/database/imgs_jpeg/
-2. Dots Detector/database/imgs/
+5. LaTex/
+6. Presentation/
 <<<<<<< HEAD
 
 =======
 2. Dots Detector/dots/inference_runs/
 2. Dots Detector/dots/runs/
-2. Dots Detector/dots/tiles/overlays/
 >>>>>>> main
 
 # Byte-compiled / optimized / DLL files
